@@ -1,0 +1,3 @@
+--path:lib
+--define:release
+--hints:off
