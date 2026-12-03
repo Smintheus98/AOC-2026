@@ -29,3 +29,18 @@ idx-mod: function [a m] [
     ; `//` works like: a + m % m (simplified) so that the result is always forward/wrap-around-positive
     a - 1 // m + 1
 ]
+
+step: function [
+  {Evaluates body for each value between low and high inclusively}
+  'word   [word!]     {Iteration counter; not local to loop}
+  low     [integer!]  {Lower bound of iteration series} 
+  high    [integer!]  {Upper bound of iteration series}
+  body    [block!]    {Block to execute}
+  /down               {Iterate backwards, from high to low}
+] [
+  repeat _ high - (low - 1) [
+    set word either down [high + 1 - _][low - 1 + _]
+    do body
+  ]
+]
+
