@@ -44,3 +44,20 @@ step: function [
   ]
 ]
 
+digit?: function [
+    ch [char!]
+    return: [logic!]
+] [
+    all [ ch >= #"0"  ch <= #"9" ]
+]
+
+dig2int: function [
+    digit [char!]
+    return: [integer!]
+] [
+    either digit? digit [
+        to-integer digit - #"0"
+    ] [
+        0
+    ]
+]
