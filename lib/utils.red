@@ -61,3 +61,12 @@ dig2int: function [
         0
     ]
 ]
+
+idx2d: function [
+    x [integer!] {`r`}
+    y [integer!] {`c`}
+    ny [integer!] {`nc`}
+    return: [integer!]
+] [
+    (x - 1) * ny + y
+]
