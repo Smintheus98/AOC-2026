@@ -5,7 +5,7 @@ idea:
 - make first column
 - make last line
 - make last column
-- from one corner only find new centres over neighbour lists of already set elements
+- from one corner only find new centgrid over neighbour lists of already set elements
     - no fiddling around with the neighbour lists themselfes and their supposedly correct order
 - once finished rotate and mirror so that indexes of ids 1, 2 and 3 match
 - calculate offset
@@ -29,52 +29,75 @@ grow-grid: function [
     tbl [map!]
     return: [block!] {block! of block! of string!: 2D grid of elements}
 ] [
-    res: copy []
+    grid: copy []
 
     ; first line:
-    append res collect [
-        keep node: first find-corners tbl
-        until [
-            keep node: first sort/compare
-                exclude tbl/:node to-block node ; issue!
-                func [a b] [(length? tbl/:a) < (length? tbl/:b)]
-            2 = length? tbl/:node
-        ]
+    append grid node: first find-corners tbl
+    until [
+        append grid node: first sort/compare
+            exclude tbl/:node grid
+            func [a b] [(length? tbl/:a) < (length? tbl/:b)]
+        3 > length? tbl/:node
     ]
 
     ; dim (x: row, y: col)
-    dim: as-pair  length? tbl / length? res  length? res
+    probe dim: as-pair  (length? tbl) / length? grid  length? grid
 
     ; create matrix as linear seqence
-    append res collect [
-        loop dim/x - 1 * dim/y [
-            keep none
-        ]
-    ]
+    append/dup grid none dim/x - 1 * dim/y
 
     ; first and last column
-    poke res (idx2d 2 1 dim/y)     (lnode: first (exclude (select tbl (first res)) res))
-    poke res (idx2d 2 dim/y dim/y) (rnode: first (exclude (select tbl (pick res (idx2d 2 dim/y dim/y))) res))
+    poke grid (idx2d 2 1 dim/y)     (lnode: first (exclude (select tbl probe (first grid)) grid))
+    poke grid (idx2d 2 dim/y dim/y) (rnode: first (exclude (select tbl probe (pick grid (idx2d 1 dim/y dim/y))) grid))
     step r 3 dim/x [
         lnode: first sort/compare
-            exclude tbl/:lnode res
+            exclude tbl/:lnode grid
             func [a b] [(length? tbl/:a) < (length? tbl/:b)]
         rnode: first sort/compare
-            exclude tbl/:rnode res
+            exclude tbl/:rnode grid
             func [a b] [(length? tbl/:a) < (length? tbl/:b)]
-        poke res (idx2d r 1 dim/y) lnode
-        poke res (idx2d r dim/y dim/y) rnode
+        poke grid (idx2d r 1 dim/y) lnode
+        poke grid (idx2d r dim/y dim/y) rnode
     ]
 
-        keep node: first (exclude (select tbl (last res/1))  res/1)
-        until [
-            keep node: first sort/compare
-                exclude tbl/:node to-block node
-                func [a b] [(length? tbl/:a) < (length? tbl/:b)]
-            2 = length? tbl/:node
+    ; last line
+    node: first skip tail grid negate dim/y
+    step c 2 dim/y - 1 [
+        node: first sort/compare
+            exclude tbl/:node grid
+            func [a b] [(length? tbl/:a) < (length? tbl/:b)]
+        poke grid (idx2d dim/x c dim/y) node
+    ]
+
+    ; diagonals
+    step r 2 dim/x - 1 [
+        step c 2 dim/y - 1 [
+            idx:       idx2d r     c     dim/y
+            idx-above: idx2d r - 1 c     dim/y
+            idx-left:  idx2d r     c - 1 dim/y
+            node: first exclude (intersect (select tbl grid/:idx-above) (select tbl (grid/:idx-left))) grid
+            poke grid idx node
         ]
     ]
-    res
+
+    grid
+]
+ 
+draw-grid: function [
+    grid [block!] {block! of block! of elements}
+    dim [pair!] {x: row, y: col}
+    return: [string!]
+] [
+    result: copy ""
+    line-sep: append/dup copy "" "  |     " dim/y
+    repeat r dim/x [
+        repeat c dim/y [
+            append result pad/left pick grid (idx2d r c dim/y) 4
+            unless c = dim/y [ append result " -- " ]
+        ]
+        unless r = dim/x [ append result reduce [newline line-sep newline] ]
+    ]
+    result
 ]
 
 example: context [
@@ -89,7 +112,8 @@ main: does [
     data: instructions2map read/lines file
     tbl: gather data
 
-    probe grow-grid probe tbl
+    grid: grow-grid probe tbl
+    write %out.grid draw-grid grid 41x41
 ]
 
 main
