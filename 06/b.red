@@ -27,51 +27,31 @@ Red [
 
 grow-grid: function [
     tbl [map!]
-    return: [block!] {block! of block! of string!: 2D grid of elements}
+    return: [block!] {block! of string!: flattened 2D grid of elements}
 ] [
-    grid: copy []
 
-    ; first line:
-    append grid node: first find-corners tbl
-    until [
-        append grid node: first sort/compare
-            exclude tbl/:node grid
-            func [a b] [(length? tbl/:a) < (length? tbl/:b)]
-        3 > length? tbl/:node
-    ]
-
-    ; dim (x: row, y: col)
-    probe dim: as-pair  (length? tbl) / length? grid  length? grid
+    ; dim (x: row, y: col), assuming grid is a sqare
+    dim: to-pair append/dup (copy []) (sqrt length? tbl) 2
 
     ; create matrix as linear seqence
-    append/dup grid none dim/x - 1 * dim/y
+    grid: append/dup (copy []) none dim/x * dim/y
 
-    ; first and last column
-    poke grid (idx2d 2 1 dim/y)     (lnode: first (exclude (select tbl probe (first grid)) grid))
-    poke grid (idx2d 2 dim/y dim/y) (rnode: first (exclude (select tbl probe (pick grid (idx2d 1 dim/y dim/y))) grid))
-    step r 3 dim/x [
-        lnode: first sort/compare
-            exclude tbl/:lnode grid
-            func [a b] [(length? tbl/:a) < (length? tbl/:b)]
-        rnode: first sort/compare
-            exclude tbl/:rnode grid
-            func [a b] [(length? tbl/:a) < (length? tbl/:b)]
-        poke grid (idx2d r 1 dim/y) lnode
-        poke grid (idx2d r dim/y dim/y) rnode
+    ; first line:
+    poke grid 1  (node: first find-corners tbl)
+    step c 2 dim/y [
+        poke grid c  (node: first sort/compare exclude tbl/:node grid func [a b] [(length? tbl/:a) < (length? tbl/:b)])
     ]
 
-    ; last line
-    node: first skip tail grid negate dim/y
-    step c 2 dim/y - 1 [
-        node: first sort/compare
-            exclude tbl/:node grid
-            func [a b] [(length? tbl/:a) < (length? tbl/:b)]
-        poke grid (idx2d dim/x c dim/y) node
+    ; first column
+    ;poke grid (idx2d 2 1 dim/y)  (node: first (exclude (select tbl (first grid)) grid))
+    node: grid/1
+    step r 2 dim/x [
+        poke grid (idx2d r 1 dim/y)  (node: first sort/compare exclude tbl/:node grid func [a b] [(length? tbl/:a) < (length? tbl/:b)])
     ]
 
-    ; diagonals
-    step r 2 dim/x - 1 [
-        step c 2 dim/y - 1 [
+    ; fill by row and column
+    step r 2 dim/x [
+        step c 2 dim/y [
             idx:       idx2d r     c     dim/y
             idx-above: idx2d r - 1 c     dim/y
             idx-left:  idx2d r     c - 1 dim/y
@@ -81,6 +61,13 @@ grow-grid: function [
     ]
 
     grid
+]
+
+transpose-grid: function [
+    grid [block!]
+    return: [block!]
+] [
+    
 ]
  
 draw-grid: function [
@@ -113,7 +100,8 @@ main: does [
     tbl: gather data
 
     grid: grow-grid probe tbl
-    write %out.grid draw-grid grid 41x41
+    dim: as-pair sqrt length? grid sqrt length? grid
+    write %out.grid draw-grid grid dim
 ]
 
 main
