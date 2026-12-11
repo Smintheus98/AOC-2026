@@ -1,0 +1,929 @@
+900
+#[
+    "SPVG" 18365x13192
+    "WPQH" 16684x13775
+    "VQJN" 19828x11849
+    "GKDDP" 18471x13692
+    "GBJ" 17901x13530
+    "PKD" 19840x10421
+    "V" 19258x10742
+    "VRWJB" 19332x11354
+    "JFWK" 18259x13120
+    "FSMB" 19935x11156
+    "GPNV" 19336x10956
+    "SMBWV" 19353x11139
+    "BT" 19567x11702
+    "WFJVBV" 19494x11819
+    "GCHG" 16553x14081
+    "H" 19574x11651
+    "TGS" 16647x13037
+    "CKTD" 17375x13366
+    "WDSSB" 17854x13016
+    "TJGJGJ" 17152x14380
+    "CCD" 19313x11443
+    "MWWTWV" 18966x11425
+    "SQ" 18425x13155
+    "NKWDVB" 17872x11964
+    "QR" 18865x12773
+    "CTF" 17030x14180
+    "HWFVMB" 20116x11445
+    "HGWV" 17160x14583
+    "HJPVJJ" 19802x11313
+    "HWCHQ" 19606x11547
+    "QJRTJG" 17033x13356
+    "RTFB" 17529x13207
+    "NR" 18507x12935
+    "WDWN" 19477x10886
+    "BBGVMD" 18040x13430
+    "KTTVT" 18861x12457
+    "DKP" 18064x13449
+    "VDWDWP" 18440x12804
+    "NNH" 19451x11478
+    "BWKFH" 19546x11095
+    "M" 19169x11112
+    "WKQQ" 19695x10766
+    "TF" 16536x14504
+    "SP" 17714x13244
+    "KBD" 18052x13740
+    "RS" 19320x11400
+    "SHTP" 20292x11704
+    "TRFG" 17762x13751
+    "MNCCW" 19999x10826
+    "CG" 18654x13247
+    "JKRQQK" 17971x12902
+    "DRT" 18641x13656
+    "BSKJ" 18959x11912
+    "BDBMQ" 19879x11857
+    "SWNQ" 18083x13203
+    "BS" 18000x12229
+    "QHGFCR" 18640x12400
+    "SFHB" 18393x13176
+    "CPKRMB" 19946x10818
+    "NHMV" 19894x10807
+    "JBCRQ" 18467x12785
+    "VGGHNW" 19110x11852
+    "W" 19096x11552
+    "CJD" 19503x11390
+    "MNWKQ" 18643x12099
+    "PFRN" 17439x14793
+    "HCW" 19729x10781
+    "SV" 17539x13009
+    "WM" 16500x14418
+    "FCDJMP" 20018x11399
+    "WFH" 19446x11064
+    "F" 19594x10997
+    "SKV" 19724x11638
+    "MFQK" 17250x13909
+    "VDD" 20072x11498
+    "PF" 19164x11519
+    "TKHD" 19055x13853
+    "WKSKT" 18105x13408
+    "RVTK" 16782x14950
+    "JMWHW" 19017x13617
+    "TNGKK" 19800x10463
+    "QRT" 19535x10354
+    "VCMM" 20203x11863
+    "JFKTQV" 18689x13614
+    "RJTWDP" 19627x11756
+    "NKGVNK" 19592x11753
+    "QTRMRT" 17210x14083
+    "QQ" 17862x13221
+    "GMMTW" 18814x10828
+    "HSK" 18023x12975
+    "RCCN" 18077x13289
+    "FDV" 19007x13351
+    "JVWVDR" 17857x13015
+    "QN" 16621x14415
+    "CB" 16663x13929
+    "DSDR" 18802x13821
+    "PPF" 19675x11714
+    "QVKHTS" 16865x13562
+    "MQ" 19638x10905
+    "QD" 16624x14010
+    "MDDHRQ" 19251x11027
+    "CN" 19619x11628
+    "CPFPBK" 16625x14190
+    "DDGJNV" 17471x13328
+    "TK" 19689x11403
+    "QTP" 16262x14684
+    "RDFWK" 18232x13517
+    "JQ" 17614x15044
+    "PC" 20035x10840
+    "NJKGVH" 19515x11543
+    "WFT" 18354x13250
+    "RNSW" 19700x11347
+    "PPP" 19477x11793
+    "BDB" 18339x12719
+    "RVTRC" 19011x11388
+    "PVMQKC" 20564x10360
+    "HT" 19489x10849
+    "G" 19539x11721
+    "SCPC" 19456x12076
+    "DNFCJ" 19409x12027
+    "CGV" 18602x13919
+    "TQGWGD" 18702x14174
+    "MGTT" 18250x12955
+    "MHPJT" 19306x13846
+    "VVQ" 18186x13611
+    "JW" 19743x10658
+    "KDVQBT" 19165x10734
+    "TVF" 19847x10635
+    "QM" 19559x11117
+    "GVVQP" 19570x11046
+    "K" 19149x10957
+    "SC" 19271x11380
+    "JTV" 19822x10978
+    "MQM" 16949x13459
+    "TFVRJ" 16572x14166
+    "RD" 19634x11624
+    "BCWHRR" 20130x11546
+    "NKKGBM" 17629x12062
+    "WWQJNS" 16524x13323
+    "TDHD" 16732x14575
+    "GGGMJ" 17651x13776
+    "HCT" 18416x12556
+    "GHGM" 18319x13143
+    "WKW" 18598x12758
+    "B" 19747x11564
+    "GFH" 19103x11702
+    "SG" 19875x10710
+    "QHJ" 19523x11809
+    "DMC" 16385x14572
+    "CV" 17360x13321
+    "HH" 18474x13641
+    "JC" 17230x13996
+    "SCKJ" 19336x11251
+    "THSWH" 18487x12107
+    "SPDQ" 19704x11430
+    "JKP" 17957x13010
+    "JHHMD" 16788x14023
+    "MCDGJB" 18773x11246
+    "MJSVQS" 19012x13484
+    "GQGS" 17948x12500
+    "NTP" 19490x10904
+    "WCMV" 18541x12801
+    "FHWK" 19191x13518
+    "TTP" 18903x11076
+    "CVDK" 18468x13795
+    "RWPMC" 18131x13584
+    "GR" 18133x13005
+    "RKSS" 17984x13175
+    "GPCWCN" 19583x11598
+    "SQCG" 18331x13260
+    "QQQCJ" 18235x13077
+    "WTQHQ" 19976x11683
+    "CNBN" 19862x11548
+    "CGRB" 19700x11568
+    "FN" 19694x10637
+    "GN" 18123x12645
+    "PQGWFS" 17264x14542
+    "NP" 19414x11493
+    "DH" 18319x13274
+    "JNVM" 17733x13267
+    "RHD" 20255x10589
+    "SH" 18232x13517
+    "NRCMHS" 19886x11533
+    "SQCSQ" 19946x10947
+    "FVQQJ" 19462x10537
+    "WFHB" 19703x10876
+    "CMVQB" 19451x11200
+    "QWVG" 20077x11626
+    "TVRF" 19872x10719
+    "TDWM" 20109x11255
+    "WRD" 17971x12902
+    "BWN" 19714x11091
+    "DGMTSD" 17830x13764
+    "KF" 18467x12785
+    "DGM" 17864x12919
+    "CQGGWH" 19277x11590
+    "CJS" 19937x10768
+    "QNPMVT" 16647x13037
+    "GC" 19466x11918
+    "PNFWRK" 17375x13366
+    "MM" 19575x11247
+    "NB" 19244x11179
+    "CDDNB" 16718x14290
+    "HVSS" 19503x11623
+    "DK" 18366x13744
+    "WBK" 18643x12099
+    "WVVNWV" 19055x13853
+    "SKJKBT" 18080x13840
+    "RRFHDP" 18111x13335
+    "HMFH" 19605x11677
+    "DKQBF" 17027x14175
+    "GSFS" 16621x14415
+    "PHTK" 19085x11006
+    "BN" 18354x13250
+    "GHRCRF" 18064x13449
+    "RDMS" 17872x11964
+    "PKDJHW" 18892x11317
+    "QRVSW" 19545x11850
+    "DTQDQ" 18861x12457
+    "GDMM" 17178x14288
+    "PSK" 18346x13545
+    "JCDBDG" 19857x11691
+    "VJVPPS" 19997x11087
+    "SGS" 20006x11391
+    "RMGWDJ" 19142x13770
+    "QMWQJ" 19840x10990
+    "FTN" 16372x14553
+    "QDJGVJ" 18084x12701
+    "PHN" 19609x11133
+    "PJ" 19915x11268
+    "NVJKC" 17651x13776
+    "KMKQD" 17264x14542
+    "CMBG" 19429x11822
+    "QWJPGM" 17230x13996
+    "TMDB" 19840x10713
+    "QBSN" 20117x11150
+    "MV" 16943x13237
+    "HDF" 19265x11111
+    "WRKFF" 17946x13111
+    "RNH" 19118x11751
+    "CVJ" 19539x11435
+    "KKCTMH" 18258x12359
+    "QKWTB" 18199x12779
+    "VGDDPK" 19268x11103
+    "PTMVC" 16788x14023
+    "GCD" 19556x11776
+    "MG" 17052x13160
+    "RKGVHR" 19572x11699
+    "NNNCT" 17963x12122
+    "NKDWH" 19141x11635
+    "QBFGCT" 18266x13578
+    "CGRFC" 19750x11605
+    "DSVWGR" 16621x14415
+    "DMFSW" 17971x12902
+    "CH" 20004x11139
+    "FFJ" 18177x12376
+    "SWQ" 17147x14361
+    "KKC" 19588x11693
+    "FVK" 19903x11570
+    "P" 19207x11034
+    "VNKP" 19572x10905
+    "CNV" 19826x11097
+    "DRWNW" 19365x10820
+    "MCNJD" 18064x13449
+    "HBGPV" 19561x11342
+    "DF" 18422x12733
+    "JMQDWG" 17375x13366
+    "HGVRCW" 17794x11872
+    "R" 19629x11738
+    "QFDHTG" 19911x11071
+    "MWQM" 18530x12618
+    "PBRCK" 19699x11001
+    "Q" 19293x10908
+    "GWVSN" 18343x13728
+    "PTHM" 17617x13355
+    "PP" 19455x10955
+    "HQGFHW" 19863x11644
+    "TQCQ" 19753x11623
+    "BB" 19450x11559
+    "FJD" 18070x12249
+    "DN" 17515x13235
+    "KGQQ" 19519x11626
+    "C" 19683x11013
+    "QNMC" 19990x11397
+    "J" 19816x11740
+    "RNNWMW" 19540x11484
+    "CT" 17719x13011
+    "PTH" 19781x11548
+    "CBQC" 19869x10927
+    "HFCT" 19773x11400
+    "GSJ" 19857x11575
+    "VG" 19533x11154
+    "N" 19499x11605
+    "FVNWP" 19724x11211
+    "VWGN" 19600x11430
+    "RRMBB" 19709x10924
+    "GJJGS" 19662x11534
+    "RT" 19601x11509
+    "STS" 19650x11255
+    "SDT" 19827x11197
+    "DM" 19949x11262
+    "PB" 19829x11093
+    "SPPQVR" 19849x11010
+    "SHOVEL" 19959x11185
+]
+#[
+    "FQNF" [["PGGD" - "HQM" / 2 + "HQM"] ["CBRP" - 88x-182] ["MPP" - 11x-127]]
+    "PGGD" [["FQNF" - "HQM" * 2 + "HQM"] ["BPM" - "HQM" * 2 + "HQM"]]
+    "HQM" [["FQNF" - "PGGD" * 2 + "PGGD"] ["BPM" - "PGGD" * 2 + "PGGD"]]
+    "BH" [["JTM" - "NS" / 2 + "NS"] ["JJ" - "DQTJR" * 2 + "DQTJR"]]
+    "JTM" [["BH" - "NS" * 2 + "NS"] ["HGHK" - "NS" * 2 + "NS"]]
+    "NS" [["BH" - "JTM" * 2 + "JTM"] ["HGHK" - "JTM" * 2 + "JTM"]]
+    "WP" [["GFFNVK" + 98x-245] ["VGKD" + -257x-172]]
+    "GFFNVK" [["WP" - 98x-245] ["SMDG" - "DQ" * 2 + "DQ"] ["GCCSF" - -2x-143]]
+    "BHG" [["MDD" + 49x-312] [18250x12955 - "BHGJTF" * 2 + "BHGJTF"]]
+    "MDD" [["BHG" - 49x-312] ["WVRRHB" - "RB" * 2 + "RB"]]
+    "WMJ" [["DKMVM" - "WRW" / 2 + "WRW"] ["RNB" - "WRW" / 2 + "WRW"]]
+    "DKMVM" [["WMJ" - "WRW" * 2 + "WRW"] ["KWCCP" - "VBTSGV" / 2 + "VBTSGV"] ["QJQBV" - "TFVRJ" * 2 + "TFVRJ"]]
+    "WRW" [["WMJ" - "DKMVM" * 2 + "DKMVM"] ["WMJ" - "RNB" * 2 + "RNB"]]
+    "MR" [["PMHW" + -97x166] ["RBBMKT" + -97x166]]
+    "PMHW" [["MR" - -97x166] ["JFK" - "JPMWC" / 2 + "JPMWC"]]
+    "PJMRT" [["DKKP" + 37x272] ["NFJB" - "QDNTMN" * 2 + "QDNTMN"]]
+    "DKKP" [["PJMRT" - 37x272] ["HBT" - "DWPNJ" * 2 + "DWPNJ"]]
+    "GV" [["QSQD" - "BVCRB" / 2 + "BVCRB"] ["QGWHKR" - "BVCRB" / 2 + "BVCRB"]]
+    "QSQD" [["GV" - "BVCRB" * 2 + "BVCRB"] ["HMSTVC" - "CPBKWG" * 2 + "CPBKWG"]]
+    "BVCRB" [["GV" - "QSQD" * 2 + "QSQD"] ["GV" - "QGWHKR" * 2 + "QGWHKR"]]
+    "MBGWCR" [["FVDD" + -49x-187] ["MKCHB" - "WKSKT" * 2 + "WKSKT"] ["BKKBN" + -49x-187]]
+    "FVDD" [["MBGWCR" - -49x-187] ["DJV" - "TJ" / 2 + "TJ"]]
+    "WVRRHB" [["RB" - "MDD" / 2 + "MDD"] ["DRVDH" - "SPPMM" * 2 + "SPPMM"]]
+    "RB" [["WVRRHB" - "MDD" * 2 + "MDD"] ["BHGJTF" + -49x312]]
+    "HRR" [["PCK" + 85x44] ["QFJHKP" - -173x17] ["BBCNBC" - "T" * 2 + "T"]]
+    "PCK" [["HRR" - 85x44]]
+    "SW" [["HBB" - "DQ" / 2 + "DQ"] ["HHBVKB" + -23x-85]]
+    "HBB" [["SW" - "DQ" * 2 + "DQ"] ["MWDJV" - "DQ" * 2 + "DQ"]]
+    "DQ" [["SW" - "HBB" * 2 + "HBB"] ["MWDJV" - "HBB" * 2 + "HBB"] ["SMDG" - "GFFNVK" * 2 + "GFFNVK"]]
+    "FS" [["RQ" - "HJVPTJ" / 2 + "HJVPTJ"] ["HJVPTJ" - "CSP" / 2 + "CSP"]]
+    "RQ" [["FS" - "HJVPTJ" * 2 + "HJVPTJ"] ["VFJD" - "GWP" / 2 + "GWP"] ["JBTCRG" - "PM" * 2 + "PM"]]
+    "HJVPTJ" [["FS" - "RQ" * 2 + "RQ"] ["FS" - "CSP" * 2 + "CSP"]]
+    "WNT" [["NKGM" - "HFGN" / 2 + "HFGN"] ["HWCMP" - "WVBCGR" * 2 + "WVBCGR"]]
+    "NKGM" [["WNT" - "HFGN" * 2 + "HFGN"] ["GPP" - "VRGM" / 2 + "VRGM"]]
+    "HFGN" [["WNT" - "NKGM" * 2 + "NKGM"] ["JPW" - 304x-119]]
+    "BJN" [["TRHVT" + -60x-244] ["GNWTFF" - "HVRWQF" * 2 + "HVRWQF"]]
+    "TRHVT" [["BJN" - -60x-244] ["RBBMKT" - "D" * 2 + "D"]]
+    "MSNSD" [["BRFTN" - "BRRGN" / 2 + "BRRGN"] ["HCDGQ" - "BRRGN" / 2 + "BRRGN"]]
+    "BRFTN" [["MSNSD" - "BRRGN" * 2 + "BRRGN"] ["KM" - "QMPCWH" / 2 + "QMPCWH"]]
+    "BRRGN" [["MSNSD" - "BRFTN" * 2 + "BRFTN"] ["MSNSD" - "HCDGQ" * 2 + "HCDGQ"]]
+    "KMW" [["QBCH" + 190x202] [18393x13176 - "DJWCRK" * 2 + "DJWCRK"]]
+    "QBCH" [["KMW" - 190x202] ["VQQ" - "DCDPF" * 2 + "DCDPF"]]
+    "TMJC" [["JJQJDB" + -20x8] ["SVS" + -20x8]]
+    "JJQJDB" [["TMJC" - -20x8] ["MHHC" - "WDBBMQ" * 2 + "WDBBMQ"]]
+    "DDHQF" [[18259x13120 - "FWS" * 2 + "FWS"] ["BJKKWM" - "FWS" * 2 + "FWS"]]
+    "FWS" [[18259x13120 - "DDHQF" * 2 + "DDHQF"] ["BJKKWM" - "DDHQF" * 2 + "DDHQF"]]
+    "MHHC" [["WDBBMQ" - "RMGWDJ" / 2 + "RMGWDJ"] ["WDBBMQ" - "JJQJDB" / 2 + "JJQJDB"]]
+    "WDBBMQ" [["MHHC" - "RMGWDJ" * 2 + "RMGWDJ"] ["MHHC" - "JJQJDB" * 2 + "JJQJDB"]]
+    "BBKNDW" [["KFVF" - "MQM" / 2 + "MQM"] ["KFVF" - "NFQGP" / 2 + "NFQGP"]]
+    "KFVF" [["BBKNDW" - "MQM" * 2 + "MQM"] ["BBKNDW" - "NFQGP" * 2 + "NFQGP"]]
+    "JHBB" [["WHJ" + -115x122] ["JMQJPC" - "CSG" * 2 + "CSG"]]
+    "WHJ" [["JHBB" - -115x122] ["KGF" - "BSBRV" * 2 + "BSBRV"]]
+    "KMMHWP" [["TWC" + -9x241] ["SBQ" - "BGTG" * 2 + "BGTG"] ["VFGVHP" - "BGTG" * 2 + "BGTG"]]
+    "TWC" [["KMMHWP" - -9x241]]
+    "NGTVS" [["HCR" - "PVNNCT" / 2 + "PVNNCT"] ["SCFJH" - "CFFWP" / 2 + "CFFWP"]]
+    "HCR" [["NGTVS" - "PVNNCT" * 2 + "PVNNCT"] ["KQS" - 111x58]]
+    "PVNNCT" [["NGTVS" - "HCR" * 2 + "HCR"] ["FBPHJ" - 111x94]]
+    "KKK" [["FWGQN" - "GHQNSS" / 2 + "GHQNSS"] ["NQRPV" + -277x-127]]
+    "FWGQN" [["KKK" - "GHQNSS" * 2 + "GHQNSS"] ["MSTF" - "GHQNSS" * 2 + "GHQNSS"]]
+    "GHQNSS" [["KKK" - "FWGQN" * 2 + "FWGQN"] ["MSTF" - "FWGQN" * 2 + "FWGQN"]]
+    "JFK" [["PMHW" - "JPMWC" * 2 + "JPMWC"] ["KST" - -185x52]]
+    "JPMWC" [["PMHW" - "JFK" * 2 + "JFK"] ["JDMPN" + 185x-52]]
+    "JMQJPC" [["CSG" - "JHBB" / 2 + "JHBB"] ["TM" - "GNWTFF" / 2 + "GNWTFF"]]
+    "CSG" [["JMQJPC" - "JHBB" * 2 + "JHBB"] ["BSBRV" - 115x-122]]
+    "DDG" [["HTMCRS" - "QP" / 2 + "QP"] ["NRKR" - 117x35] ["VTFBMF" - -132x298]]
+    "HTMCRS" [["DDG" - "QP" * 2 + "QP"] ["HTCWPV" - "QP" * 2 + "QP"]]
+    "QP" [["DDG" - "HTMCRS" * 2 + "HTMCRS"] ["HTCWPV" - "HTMCRS" * 2 + "HTMCRS"]]
+    "VDB" [["PT" - "SNPS" / 2 + "SNPS"] ["NSB" - "MFR" * 2 + "MFR"]]
+    "PT" [["VDB" - "SNPS" * 2 + "SNPS"] [18530x12618 - "TKS" * 2 + "TKS"]]
+    "SNPS" [["VDB" - "PT" * 2 + "PT"] ["NFJB" - "QMR" * 2 + "QMR"]]
+    "WNGF" [[18425x13155 - "RCB" / 2 + "RCB"] ["RCB" - "NCD" / 2 + "NCD"]]
+    "RCB" [["WNGF" - "SQ" * 2 + "SQ"] ["WNGF" - "NCD" * 2 + "NCD"]]
+    "TQPC" [["CR" - "FBK" / 2 + "FBK"] ["SPDNT" + 48x-78]]
+    "CR" [["TQPC" - "FBK" * 2 + "FBK"] ["PDKPHC" + -97x-9]]
+    "FBK" [["TQPC" - "CR" * 2 + "CR"] ["KV" - 97x9]]
+    "QDTJQF" [["KQKNH" + -38x43] ["BV" - "RGM" * 2 + "RGM"]]
+    "KQKNH" [["QDTJQF" - -38x43] ["CJV" - "FQK" * 2 + "FQK"]]
+    "HPH" [["GMHBB" - "GNDQWQ" / 2 + "GNDQWQ"] ["PRSC" - "SHSCK" * 2 + "SHSCK"] ["PRSC" - "MTCKFB" * 2 + "MTCKFB"]]
+    "GMHBB" [["HPH" - "GNDQWQ" * 2 + "GNDQWQ"] ["SM" - "QWK" / 2 + "QWK"] ["FBNRDK" - "TSVNGB" / 2 + "TSVNGB"]]
+    "GNDQWQ" [["HPH" - "GMHBB" * 2 + "GMHBB"]]
+    "BPB" [["MRH" + -195x226] ["SPDNT" + -195x226]]
+    "MRH" [["BPB" - -195x226] ["WDJC" + 110x-133]]
+    "SBQ" [["KMMHWP" - "BGTG" / 2 + "BGTG"] ["RRQSD" - "TVHSM" * 2 + "TVHSM"]]
+    "BGTG" [["SBQ" - "KMMHWP" * 2 + "KMMHWP"] ["VFGVHP" - "KMMHWP" * 2 + "KMMHWP"]]
+    "FJ" [["JNH" - "FFJ" / 2 + "FFJ"] ["TBC" - "FFF" * 2 + "FFF"] ["DTNH" - -249x-67]]
+    "JNH" [["FJ" - "FFJ" * 2 + "FFJ"]]
+    "CBHBJK" [[18865x12773 - "RNVN" * 2 + "RNVN"] ["PSM" - 96x279]]
+    "RNVN" [[18865x12773 - "CBHBJK" * 2 + "CBHBJK"] ["JN" + -96x-279]]
+    "RQPMW" [["PQFG" + -126x162] ["TG" - "KDKKDH" * 2 + "KDKKDH"]]
+    "PQFG" [["RQPMW" - -126x162] ["RR" - "QRBVN" * 2 + "QRBVN"]]
+    "QH" [["NWNT" + -128x-153] ["TBQFH" - "QJKP" / 2 + "QJKP"]]
+    "NWNT" [["QH" - -128x-153] ["FNGW" - -128x-153]]
+    "HTCWPV" [["HTMCRS" - "QP" / 2 + "QP"] ["THQNH" - -6x30] ["WNQ" - "BPFH" / 2 + "BPFH"]]
+    "BV" [["QDTJQF" - "RGM" / 2 + "RGM"] ["CCCCT" - "QNM" * 2 + "QNM"]]
+    "RGM" [["BV" - "QDTJQF" * 2 + "QDTJQF"] ["THCQ" - "NVJGN" * 2 + "NVJGN"] ["FQK" - 38x-43]]
+    "FBNRDK" [["RQB" + 283x-55] ["GMHBB" - "TSVNGB" * 2 + "TSVNGB"]]
+    "RQB" [["FBNRDK" - 283x-55] ["QWCW" - "STGFJM" * 2 + "STGFJM"]]
+    "BPFH" [["SHK" + 184x-255] ["KSG" - "QHBWPR" * 2 + "QHBWPR"] ["HTCWPV" - "WNQ" * 2 + "WNQ"]]
+    "SHK" [["BPFH" - 184x-255] ["HN" - "NRR" * 2 + "NRR"]]
+    "VRGM" [["JPVHFS" - "JNCPJ" / 2 + "JNCPJ"] ["NKGM" - "GPP" * 2 + "GPP"]]
+    "JPVHFS" [["VRGM" - "JNCPJ" * 2 + "JNCPJ"] ["VQFDRV" - 10x-202]]
+    "JNCPJ" [["VRGM" - "JPVHFS" * 2 + "JPVHFS"] ["TN" + -10x202]]
+    "SBSNS" [["HMSTVC" - "RCGQJT" / 2 + "RCGQJT"]]
+    "HMSTVC" [["SBSNS" - "RCGQJT" * 2 + "RCGQJT"] ["DBQ" + -214x48] ["QSQD" - "CPBKWG" / 2 + "CPBKWG"]]
+    "RCGQJT" [["SBSNS" - "HMSTVC" * 2 + "HMSTVC"] ["FDMQNV" - -109x194] ["PPN" - "SHCW" * 2 + "SHCW"]]
+    "KSG" [["QHBWPR" - "BPFH" / 2 + "BPFH"] ["RQMDC" - "GNWC" * 2 + "GNWC"]]
+    "QHBWPR" [["KSG" - "BPFH" * 2 + "BPFH"] ["NRR" - -184x255]]
+    "CPDMJG" [["FW" + 277x13] ["KB" - 209x-190]]
+    "FW" [["CPDMJG" - 277x13] ["CSD" - 277x13]]
+    "SHRN" [["CBT" - "MGJHT" / 2 + "MGJHT"] ["GT" - "MTCDD" * 2 + "MTCDD"]]
+    "CBT" [["SHRN" - "MGJHT" * 2 + "MGJHT"] ["RKRHSG" - "FB" / 2 + "FB"]]
+    "MGJHT" [["SHRN" - "CBT" * 2 + "CBT"] ["RJQ" - 236x276]]
+    "FBPHJ" [["PVNNCT" + 111x94] ["HN" + 34x5]]
+    "SFPQB" [["SM" - "QWK" / 2 + "QWK"] ["FFF" - "TFVRJ" / 2 + "TFVRJ"]]
+    "SM" [["SFPQB" - "QWK" * 2 + "QWK"] ["GMHBB" - "QWK" * 2 + "QWK"]]
+    "QWK" [["SFPQB" - "SM" * 2 + "SM"] ["GMHBB" - "SM" * 2 + "SM"]]
+    "QWCW" [["STGFJM" - "RQB" / 2 + "RQB"] ["BST" - "RFCVQ" / 2 + "RFCVQ"]]
+    "STGFJM" [["QWCW" - "RQB" * 2 + "RQB"] ["TSVNGB" + -283x55]]
+    "TBQFH" [["QH" - "QJKP" * 2 + "QJKP"] ["JNHH" - "KRHGPM" * 2 + "KRHGPM"] [16536x14504 - "QJKP" * 2 + "QJKP"]]
+    "QJKP" [["QH" - "TBQFH" * 2 + "TBQFH"] [16536x14504 - "TBQFH" * 2 + "TBQFH"]]
+    "NPNJ" [["NN" + 327x189] ["QHRBB" + 327x189]]
+    "NN" [["NPNJ" - 327x189] ["BF" - -364x244]]
+    "DTDTJB" [["HRMMCW" - "TFBW" / 2 + "TFBW"] ["WJGN" + -329x306]]
+    "HRMMCW" [["DTDTJB" - "TFBW" * 2 + "TFBW"] ["KTDNQ" - "TFBW" * 2 + "TFBW"]]
+    "TFBW" [["DTDTJB" - "HRMMCW" * 2 + "HRMMCW"] ["KTDNQ" - "HRMMCW" * 2 + "HRMMCW"]]
+    "RBBMKT" [["D" - "TRHVT" / 2 + "TRHVT"] ["MR" - -97x166]]
+    "D" [["RBBMKT" - "TRHVT" * 2 + "TRHVT"] ["HVRWQF" + 60x244]]
+    "QMR" [["THPT" - "FCCWGN" / 2 + "FCCWGN"] ["NFJB" - "SNPS" * 2 + "SNPS"]]
+    "THPT" [["QMR" - "FCCWGN" * 2 + "FCCWGN"] [18354x13250 - "FCCWGN" * 2 + "FCCWGN"]]
+    "FCCWGN" [["QMR" - "THPT" * 2 + "THPT"] [18354x13250 - "THPT" * 2 + "THPT"] ["GPSP" - "RCC" * 2 + "RCC"]]
+    "SPPMM" [["WHS" + -105x-97] ["NSB" - "MT" * 2 + "MT"] ["DRVDH" - "WVRRHB" * 2 + "WVRRHB"]]
+    "WHS" [["SPPMM" - -105x-97]]
+    "DMQRD" [["KD" - "FMQBFP" / 2 + "FMQBFP"] ["NSKT" - "PTMVC" * 2 + "PTMVC"]]
+    "KD" [["DMQRD" - "FMQBFP" * 2 + "FMQBFP"] ["WV" + -101x-47]]
+    "FMQBFP" [["DMQRD" - "KD" * 2 + "KD"] ["TR" - -64x-352]]
+    "KJF" [["WTB" - "HR" / 2 + "HR"] ["GCCSF" - -2x-143]]
+    "WTB" [["KJF" - "HR" * 2 + "HR"] ["JKGVW" - -66x206]]
+    "HR" [["KJF" - "WTB" * 2 + "WTB"] ["RWDSJR" + 66x-206]]
+    "JBQKBC" [["VTFBMF" + 52x111] ["GNKHVG" + 52x111]]
+    "VTFBMF" [["JBQKBC" - 52x111] ["DDG" + -132x298]]
+    "KQ" [[17651x13776 - "WTPR" * 2 + "WTPR"] ["VGPTSW" + 10x50] ["FKTBG" - -12x-17]]
+    "WTPR" [[17651x13776 - "KQ" * 2 + "KQ"] ["TGP" - -10x-50]]
+    "BVWTTK" [[17529x13207 - "CBDHWG" * 2 + "CBDHWG"] ["GSHQ" - "QGDQCD" * 2 + "QGDQCD"]]
+    "CBDHWG" [[17529x13207 - "BVWTTK" * 2 + "BVWTTK"] ["NQHDN" - "MV" / 2 + "MV"]]
+    "JJ" [["BQTSH" + 267x283] ["DQTJR" - "BH" / 2 + "BH"]]
+    "BQTSH" [["JJ" - 267x283] ["TNDDG" - 267x283]]
+    "FJCCH" [["JTBHW" + 1x67] ["FCV" - "TJRCH" / 2 + "TJRCH"]]
+    "JTBHW" [["FJCCH" - 1x67] ["JQPM" - -47x239]]
+    "GMSGJ" [[18507x12935 - "RSCSQH" / 2 + "RSCSQH"] ["NW" - "WS" * 2 + "WS"]]
+    "RSCSQH" [["GMSGJ" - "NR" * 2 + "NR"] ["PSQ" - "QB" / 2 + "QB"]]
+    "MFR" [["WBNN" - "PDD" / 2 + "PDD"] ["NSB" - "VDB" * 2 + "VDB"]]
+    "WBNN" [["MFR" - "PDD" * 2 + "PDD"] ["RR" - "PDD" * 2 + "PDD"]]
+    "PDD" [["MFR" - "WBNN" * 2 + "WBNN"] ["RR" - "WBNN" * 2 + "WBNN"]]
+    "GPHGBB" [["NDKCC" + -134x23] ["FPNDKH" - "BWJQ" / 2 + "BWJQ"]]
+    "NDKCC" [["GPHGBB" - -134x23] ["KDJD" - -134x23]]
+    "TJHKFP" [["KGMFQ" + 205x-117] ["BSPC" - "PND" * 2 + "PND"]]
+    "KGMFQ" [["TJHKFP" - 205x-117] ["CSNKR" - 205x-117]]
+    "RCQFS" [["GQRSPJ" + 82x43] ["RJQ" + 82x43]]
+    "GQRSPJ" [["RCQFS" - 82x43] ["TBG" - "JFWQMJ" * 2 + "JFWQMJ"]]
+    "SHSCK" [[17971x12902 - "KSBWHF" / 2 + "KSBWHF"] ["PRSC" - "HPH" * 2 + "HPH"]]
+    "KSBWHF" [["SHSCK" - "DMFSW" * 2 + "DMFSW"] [18366x13744 - "TDSR" / 2 + "TDSR"]]
+    "QTT" [["WQMGPC" - "VTNJWS" / 2 + "VTNJWS"] ["VTNJWS" - "NDTQ" / 2 + "NDTQ"]]
+    "WQMGPC" [["QTT" - "VTNJWS" * 2 + "VTNJWS"] ["DNRG" - 191x-287] ["MRKB" - "CWWJ" / 2 + "CWWJ"]]
+    "VTNJWS" [["QTT" - "WQMGPC" * 2 + "WQMGPC"] ["QTT" - "NDTQ" * 2 + "NDTQ"]]
+    "KVJD" [["SHGW" + -69x-124] ["RDQSVF" - "HCWHDC" * 2 + "HCWHDC"]]
+    "SHGW" [["KVJD" - -69x-124] [18111x13335 - "HDSWQ" * 2 + "HDSWQ"]]
+    "DBDWD" [["HGV" + 253x-124] ["CDS" - "QVTVV" * 2 + "QVTVV"]]
+    "HGV" [["DBDWD" - 253x-124] ["KSWV" + -75x-166] [17539x13009 - "QJPP" * 2 + "QJPP"]]
+    "KHTNBH" [["JCWB" + -197x-109] ["JSFGB" + -197x-109]]
+    "JCWB" [["KHTNBH" - -197x-109] ["WHG" + -1x312]]
+    "BF" [["NN" + -364x244] ["CD" + -364x244]]
+    "JKGVW" [["WTB" + -66x206] ["VRQ" - "RWDSJR" * 2 + "RWDSJR"]]
+    "GNCPM" [["KGTSDB" - "CFM" / 2 + "CFM"]]
+    "KGTSDB" [["GNCPM" - "CFM" * 2 + "CFM"] ["JSFGB" - -296x84] ["QTPJV" - -296x84]]
+    "CFM" [["GNCPM" - "KGTSDB" * 2 + "KGTSDB"] ["VFD" + -101x113] ["MJQWNQ" - "DVMTWQ" * 2 + "DVMTWQ"]]
+    "DBQ" [["HMSTVC" - -214x48] ["QHRBB" - -214x48]]
+    "DTPRW" [[18440x12804 - "KWVM" * 2 + "KWVM"] ["MSTF" - "KWVM" * 2 + "KWVM"]]
+    "KWVM" [[18440x12804 - "DTPRW" * 2 + "DTPRW"] ["RJWJV" + 99x-165] ["MSTF" - "DTPRW" * 2 + "DTPRW"]]
+    "DSJNBS" [[17147x14361 - "TWFRS" * 2 + "TWFRS"] ["QRF" - "TWFRS" * 2 + "TWFRS"]]
+    "TWFRS" [[17147x14361 - "DSJNBS" * 2 + "DSJNBS"] ["QRF" - "DSJNBS" * 2 + "DSJNBS"]]
+    "JNHH" [["KRHGPM" - "TBQFH" / 2 + "TBQFH"] ["GS" + -90x358] ["KJ" + 132x-356]]
+    "KRHGPM" [["JNHH" - "TBQFH" * 2 + "TBQFH"]]
+    "JP" [["PND" - "DGM" / 2 + "DGM"] ["CDJ" + -218x-283]]
+    "PND" [["JP" - "DGM" * 2 + "DGM"] ["BSPC" - "TJHKFP" * 2 + "TJHKFP"]]
+    "WKD" [["TTGBG" - "BKKBN" / 2 + "BKKBN"] ["DDFG" - "VFGVHP" / 2 + "VFGVHP"]]
+    "TTGBG" [["WKD" - "BKKBN" * 2 + "BKKBN"] ["WV" + -297x186]]
+    "BKKBN" [["WKD" - "TTGBG" * 2 + "TTGBG"] ["MBGWCR" - -49x-187]]
+    "RWT" [["TRD" - "FTDHFN" / 2 + "FTDHFN"] ["NVPMCT" - -144x80]]
+    "TRD" [["RWT" - "FTDHFN" * 2 + "FTDHFN"] ["KQS" - "FTDHFN" * 2 + "FTDHFN"]]
+    "FTDHFN" [["RWT" - "TRD" * 2 + "TRD"] ["KQS" - "TRD" * 2 + "TRD"]]
+    "MSKW" [["TRWPB" - "BM" / 2 + "BM"] ["RDR" - -12x-22]]
+    "TRWPB" [["MSKW" - "BM" * 2 + "BM"] ["SPHP" - "BM" * 2 + "BM"]]
+    "BM" [["MSKW" - "TRWPB" * 2 + "TRWPB"] ["SPHP" - "TRWPB" * 2 + "TRWPB"] ["QCCM" - "KT" * 2 + "KT"]]
+    "SPHP" [["VGKD" + -257x-172] ["TRWPB" - "BM" / 2 + "BM"]]
+    "VGKD" [["SPHP" - -257x-172] ["WP" - -257x-172]]
+    "JB" [["WKV" - "FH" / 2 + "FH"] ["BHGTC" - "FFHP" * 2 + "FFHP"]]
+    "WKV" [["JB" - "FH" * 2 + "FH"] [18343x13728 - "FH" * 2 + "FH"]]
+    "FH" [["JB" - "WKV" * 2 + "WKV"] [18343x13728 - "WKV" * 2 + "WKV"]]
+    "PPKKR" [["JNBTRK" - "GF" / 2 + "GF"] ["JNBTRK" - "PMGRK" / 2 + "PMGRK"]]
+    "JNBTRK" [["PPKKR" - "GF" * 2 + "GF"] ["PPKKR" - "PMGRK" * 2 + "PMGRK"]]
+    "GF" [["PPKKR" - "JNBTRK" * 2 + "JNBTRK"] ["BWDGHB" - "BRDHT" * 2 + "BRDHT"]]
+    "SPWH" [["NNNP" + -86x-32] ["HPNC" + 461x-75] ["MRD" - "CSD" / 2 + "CSD"]]
+    "NNNP" [["SPWH" - -86x-32] ["KGF" - -86x-32]]
+    "THCQ" [["RGM" - "NVJGN" / 2 + "NVJGN"]]
+    "NVJGN" [["THCQ" - "RGM" * 2 + "RGM"] ["KT" - "BC" * 2 + "BC"] [18339x12719 - "BC" * 2 + "BC"]]
+    "QRKRG" [["KDNTT" + 34x-85] ["FVB" + 34x-85]]
+    "KDNTT" [["QRKRG" - 34x-85] ["SQC" - 18x-251]]
+    "DDFG" [["WKD" - "VFGVHP" * 2 + "VFGVHP"] ["FB" - "RKRHSG" / 2 + "RKRHSG"]]
+    "VFGVHP" [["WKD" - "DDFG" * 2 + "DDFG"] ["KMMHWP" - "BGTG" / 2 + "BGTG"]]
+    "BWJQ" [["HCP" + 300x-353] ["KPFQH" - "FPNDKH" * 2 + "FPNDKH"] ["GPHGBB" - "FPNDKH" * 2 + "FPNDKH"]]
+    "HCP" [["BWJQ" - 300x-353]]
+    "RJQ" [["MGJHT" + 236x276] ["RCQFS" - 82x43]]
+    "DCDPF" [["DJWCRK" + -190x-202] ["VQQ" - "QBCH" * 2 + "QBCH"]]
+    "DJWCRK" [["DCDPF" - -190x-202] [18393x13176 - "KMW" * 2 + "KMW"]]
+    "QTPJV" [["BMN" + -261x51] ["KGTSDB" + -296x84]]
+    "BMN" [["QTPJV" - -261x51] ["DTCW" - "TBC" * 2 + "TBC"]]
+    "WDJC" [["MRH" - 110x-133] ["TM" + 94x-132]]
+    "BMDB" [[17714x13244 - "PSG" * 2 + "PSG"] ["KWSFF" + 45x173]]
+    "PSG" [[17714x13244 - "BMDB" * 2 + "BMDB"] ["TQ" - -45x-173]]
+    "HWCMP" [["MKGRTR" + 61x-59] ["WNT" - "WVBCGR" / 2 + "WVBCGR"]]
+    "MKGRTR" [["HWCMP" - 61x-59] ["KMTTJJ" - 61x-59]]
+    "GNWTFF" [["HVRWQF" - "BJN" / 2 + "BJN"] ["JMQJPC" - "TM" * 2 + "TM"]]
+    "HVRWQF" [["GNWTFF" - "BJN" * 2 + "BJN"] ["D" - 60x244]]
+    "KWSFF" [["BMDB" - 45x173] ["KDJD" - "TQ" * 2 + "TQ"]]
+    "GBRJT" [["PDST" - "HTPP" / 2 + "HTPP"] ["WD" - "HTPP" / 2 + "HTPP"]]
+    "PDST" [["GBRJT" - "HTPP" * 2 + "HTPP"] ["TGP" - "VGPTSW" / 2 + "VGPTSW"]]
+    "HTPP" [["GBRJT" - "PDST" * 2 + "PDST"] ["GBRJT" - "WD" * 2 + "WD"]]
+    "PWC" [["VTW" + -98x-370] ["FJCHGR" + -147x-24]]
+    "VTW" [["PWC" - -98x-370] ["GMFTG" - -98x-370]]
+    "BSPC" [["PND" - "TJHKFP" / 2 + "TJHKFP"] ["HMSJC" - "GPKFCW" / 2 + "GPKFCW"]]
+    "KDJD" [["NDKCC" + -134x23] ["KWSFF" - "TQ" / 2 + "TQ"]]
+    "SVS" [["TMJC" - -20x8] ["WRWKMT" - "MHPJT" / 2 + "MHPJT"]]
+    "TC" [[18052x13740 - "VQSCC" * 2 + "VQSCC"] ["GPKFCW" - -151x-255]]
+    "VQSCC" [[18052x13740 - "TC" * 2 + "TC"] ["HMSJC" + 151x255]]
+    "NSB" [["MFR" - "VDB" / 2 + "VDB"] ["MT" - "SPPMM" / 2 + "SPPMM"]]
+    "WJGN" [["DTDTJB" - -329x306] ["GBHBN" - -329x306]]
+    "RWDSJR" [["HR" - 66x-206] ["VRQ" - "JKGVW" * 2 + "JKGVW"]]
+    "PSQ" [["RSCSQH" - "QB" * 2 + "QB"] ["NCD" - "QB" * 2 + "QB"]]
+    "QB" [["RSCSQH" - "PSQ" * 2 + "PSQ"] ["NCD" - "PSQ" * 2 + "PSQ"]]
+    "WHPBM" [[17230x13996 - "CFV" / 2 + "CFV"] ["TCQ" - "QMWRMF" * 2 + "QMWRMF"] ["TJ" - "CFV" / 2 + "CFV"]]
+    "CFV" [["WHPBM" - "QWJPGM" * 2 + "QWJPGM"] ["WHPBM" - "TJ" * 2 + "TJ"]]
+    "NWCWHR" [[16385x14572 - "RC" * 2 + "RC"] ["MJJ" - "KFVHP" / 2 + "KFVHP"] ["DFBH" + 64x-321]]
+    "RC" [[16385x14572 - "NWCWHR" * 2 + "NWCWHR"]]
+    "HHBVKB" [["SW" - -23x-85] ["HBCCTW" - -23x-85]]
+    "FJCHGR" [["PWC" - -147x-24] ["DJV" - -147x-24]]
+    "FDM" [["NCQSH" - "CFT" / 2 + "CFT"] ["VRQ" - "MKDMK" * 2 + "MKDMK"]]
+    "NCQSH" [["FDM" - "CFT" * 2 + "CFT"] ["SDSTWV" + 0x-27]]
+    "CFT" [["FDM" - "NCQSH" * 2 + "NCQSH"] ["DTHW" - 0x27]]
+    "JSSV" [["WCV" - "THRPVM" / 2 + "THRPVM"] ["WCV" - "KT" / 2 + "KT"]]
+    "WCV" [["JSSV" - "THRPVM" * 2 + "THRPVM"] ["JSSV" - "KT" * 2 + "KT"]]
+    "THRPVM" [["JSSV" - "WCV" * 2 + "WCV"] ["KGB" - -99x-176]]
+    "SBN" [["KMTTJJ" - "DGVR" / 2 + "DGVR"] ["DTHW" - "SDSTWV" / 2 + "SDSTWV"]]
+    "KMTTJJ" [["SBN" - "DGVR" * 2 + "DGVR"] ["MKGRTR" + 61x-59]]
+    "DGVR" [["SBN" - "KMTTJJ" * 2 + "KMTTJJ"] ["GS" + -90x358]]
+    "VGPTSW" [["KQ" - 10x50] ["PDST" - "TGP" * 2 + "TGP"]]
+    "GPKFCW" [["TC" + -151x-255] ["BSPC" - "HMSJC" * 2 + "HMSJC"]]
+    "KGB" [["THRPVM" + -99x-176] ["MT" + -99x-176]]
+    "TMMFRB" [["TR" - "HVGCSF" / 2 + "HVGCSF"] ["HVGCSF" - "NFQGP" / 2 + "NFQGP"]]
+    "TR" [["TMMFRB" - "HVGCSF" * 2 + "HVGCSF"] ["FMQBFP" + -64x-352]]
+    "HVGCSF" [["TMMFRB" - "TR" * 2 + "TR"] ["TMMFRB" - "NFQGP" * 2 + "NFQGP"]]
+    "RCC" [["BJHCSN" - "SMDPQ" / 2 + "SMDPQ"] [18083x13203 - "DRVDH" * 2 + "DRVDH"] ["GPSP" - "FCCWGN" * 2 + "FCCWGN"]]
+    "BJHCSN" [["RCC" - "SMDPQ" * 2 + "SMDPQ"] ["CGPDJS" - -315x-12]]
+    "SMDPQ" [["RCC" - "BJHCSN" * 2 + "BJHCSN"] ["BVRDJP" + 315x12]]
+    "NFMSSD" [["VMGFB" - "SGM" / 2 + "SGM"] ["PGVG" - "RCCN" / 2 + "RCCN"]]
+    "VMGFB" [["NFMSSD" - "SGM" * 2 + "SGM"] ["BJKKWM" - "SGM" * 2 + "SGM"]]
+    "SGM" [["NFMSSD" - "VMGFB" * 2 + "VMGFB"] ["BJKKWM" - "VMGFB" * 2 + "VMGFB"]]
+    "HMHMG" [["THMBT" - "NDNDGW" / 2 + "NDNDGW"] ["WS" - "THMBT" / 2 + "THMBT"] ["MJWV" - "MPQFQP" * 2 + "MPQFQP"]]
+    "THMBT" [["HMHMG" - "NDNDGW" * 2 + "NDNDGW"] ["HMHMG" - "WS" * 2 + "WS"]]
+    "NDNDGW" [["HMHMG" - "THMBT" * 2 + "THMBT"] ["TMF" - "JSP" / 2 + "JSP"]]
+    "RDQSVF" [["KVJD" - "HCWHDC" / 2 + "HCWHDC"] [17862x13221 - "TCQ" * 2 + "TCQ"]]
+    "HCWHDC" [["RDQSVF" - "KVJD" * 2 + "KVJD"] ["HDSWQ" - 69x124]]
+    "RM" [["HCDGQ" - "PW" / 2 + "PW"] ["NQHDN" - "WD" * 2 + "WD"]]
+    "HCDGQ" [["RM" - "PW" * 2 + "PW"] ["MSNSD" - "BRRGN" * 2 + "BRRGN"]]
+    "PW" [["RM" - "HCDGQ" * 2 + "HCDGQ"] ["QMNWT" + 55x-237]]
+    "BST" [["QWCW" - "RFCVQ" * 2 + "RFCVQ"] ["HGT" - "RFCVQ" * 2 + "RFCVQ"] [18186x13611 - "TRBVW" / 2 + "TRBVW"]]
+    "RFCVQ" [["QWCW" - "BST" * 2 + "BST"] ["HGT" - "BST" * 2 + "BST"]]
+    "QDTHW" [["JJFPW" + -146x140] [16262x14684 - "MJDJ" * 2 + "MJDJ"]]
+    "JJFPW" [["QDTHW" - -146x140] ["VGS" - "BTSDD" * 2 + "BTSDD"]]
+    "VFJD" [["RQ" - "GWP" * 2 + "GWP"] [16663x13929 - "GWP" * 2 + "GWP"]]
+    "GWP" [["RQ" - "VFJD" * 2 + "VFJD"] [16663x13929 - "VFJD" * 2 + "VFJD"]]
+    "BPM" [["CVPKCG" + 171x30] ["HQM" - "PGGD" / 2 + "PGGD"]]
+    "CVPKCG" [["BPM" - 171x30] ["VW" - 171x30]]
+    "HN" [["NRR" - "SHK" / 2 + "SHK"] ["FBPHJ" - 34x5]]
+    "NRR" [["HN" - "SHK" * 2 + "SHK"] ["QHBWPR" + -184x255]]
+    "FNN" [[18346x13545 - "SSHH" * 2 + "SSHH"] ["VTHW" + -136x280] ["NCTNRC" - "JQDKHN" / 2 + "JQDKHN"]]
+    "SSHH" [[18346x13545 - "FNN" * 2 + "FNN"]]
+    "KFVHP" [["MW" - "KJRRPT" / 2 + "KJRRPT"] ["NWCWHR" - "MJJ" * 2 + "MJJ"]]
+    "MW" [["KFVHP" - "KJRRPT" * 2 + "KJRRPT"] [18365x13192 - "KJRRPT" * 2 + "KJRRPT"]]
+    "KJRRPT" [["KFVHP" - "MW" * 2 + "MW"] [18365x13192 - "MW" * 2 + "MW"]]
+    "FDMQNV" [["RCGQJT" + -109x194] [16732x14575 - "DCM" * 2 + "DCM"]]
+    "TTTKW" [["KGN" + -158x74]]
+    "KGN" [["TTTKW" - -158x74] ["GDMQDT" - "JKT" / 2 + "JKT"] ["GDMQDT" - "CPBKWG" / 2 + "CPBKWG"]]
+    "CCCCT" [["BV" - "QNM" / 2 + "QNM"] ["RMS" - "TBCF" / 2 + "TBCF"] ["TDT" - "FJVMQ" * 2 + "FJVMQ"]]
+    "QNM" [["CCCCT" - "BV" * 2 + "BV"] [18802x13821 - "WRWKMT" * 2 + "WRWKMT"]]
+    "DRVDH" [[18083x13203 - "RCC" * 2 + "RCC"] ["SPPMM" - "WVRRHB" / 2 + "WVRRHB"]]
+    "MWDJV" [["WHG" + -1x312] ["DQ" - "HBB" / 2 + "HBB"]]
+    "WHG" [["MWDJV" - -1x312] ["JCWB" - -1x312]]
+    "VM" [["RPGCR" - "KKCJ" / 2 + "KKCJ"] ["KNQWGG" - -166x-167]]
+    "RPGCR" [["VM" - "KKCJ" * 2 + "KKCJ"] ["CWGKST" - "KKCJ" * 2 + "KKCJ"]]
+    "KKCJ" [["VM" - "RPGCR" * 2 + "RPGCR"] ["CWGKST" - "RPGCR" * 2 + "RPGCR"] ["WSRHF" - "NCTNRC" / 2 + "NCTNRC"]]
+    "QGWHKR" [["TMHT" - "GNRFPM" / 2 + "GNRFPM"] ["GV" - "BVCRB" * 2 + "BVCRB"]]
+    "TMHT" [["QGWHKR" - "GNRFPM" * 2 + "GNRFPM"] ["HJR" - -125x-108]]
+    "GNRFPM" [["QGWHKR" - "TMHT" * 2 + "TMHT"] ["JRNBK" + 125x108]]
+    "BHGJTF" [["RB" - -49x312] [18250x12955 - "BHG" * 2 + "BHG"]]
+    "HGT" [["BBPRTR" - "VGS" / 2 + "VGS"] ["BST" - "RFCVQ" / 2 + "RFCVQ"]]
+    "BBPRTR" [["HGT" - "VGS" * 2 + "VGS"] ["FNGW" - "QVJN" * 2 + "QVJN"]]
+    "VGS" [["HGT" - "BBPRTR" * 2 + "BBPRTR"] ["BTSDD" - "JJFPW" / 2 + "JJFPW"]]
+    "DFBH" [["SD" - "MTKSNW" / 2 + "MTKSNW"] ["NWCWHR" - 64x-321]]
+    "SD" [["DFBH" - "MTKSNW" * 2 + "MTKSNW"] ["DDTN" - "MTKSNW" * 2 + "MTKSNW"]]
+    "MTKSNW" [["DFBH" - "SD" * 2 + "SD"] ["DDTN" - "SD" * 2 + "SD"]]
+    "VKQCNN" [["TNDDG" - "DB" / 2 + "DB"] ["DB" - "CD" / 2 + "CD"]]
+    "TNDDG" [["VKQCNN" - "DB" * 2 + "DB"] [16625x14190 - "SBMMDT" / 2 + "SBMMDT"] ["BQTSH" + 267x283]]
+    "DB" [["VKQCNN" - "TNDDG" * 2 + "TNDDG"] ["VKQCNN" - "CD" * 2 + "CD"]]
+    "RDR" [["MSKW" + -12x-22] ["PGVG" + -12x-22]]
+    "FFF" [["SFPQB" - "TFVRJ" * 2 + "TFVRJ"] ["TBC" - "FJ" * 2 + "FJ"]]
+    "FNGW" [["NWNT" + -128x-153] ["QVJN" - "BBPRTR" / 2 + "BBPRTR"]]
+    "RKRHSG" [["CBT" - "FB" * 2 + "FB"] ["DDFG" - "FB" * 2 + "FB"]]
+    "FB" [["CBT" - "RKRHSG" * 2 + "RKRHSG"] ["DDFG" - "RKRHSG" * 2 + "RKRHSG"]]
+    "QHRBB" [["DBQ" + -214x48] ["NPNJ" - 327x189]]
+    "TJRCH" [["BJPF" + -260x-86] ["FJCCH" - "FCV" * 2 + "FCV"]]
+    "BJPF" [["TJRCH" - -260x-86] ["RQCFKF" - "PKC" * 2 + "PKC"]]
+    "KSWV" [["HGV" - -75x-166]]
+    "MRK" [["PRBNQ" - "MVWKST" / 2 + "MVWKST"] ["GPP" + -90x-228] ["MHNMS" + -297x46]]
+    "PRBNQ" [["MRK" - "MVWKST" * 2 + "MVWKST"] ["CSMP" - "NDH" * 2 + "NDH"] ["CSMP" - "NVQ" * 2 + "NVQ"]]
+    "MVWKST" [["MRK" - "PRBNQ" * 2 + "PRBNQ"]]
+    "NFJB" [["PJMRT" - "QDNTMN" / 2 + "QDNTMN"] ["QMR" - "SNPS" / 2 + "SNPS"]]
+    "QDNTMN" [["NFJB" - "PJMRT" * 2 + "PJMRT"] ["JCCBDS" + -69x-9] ["DWPNJ" - -37x-272]]
+    "FVB" [["QRKRG" - 34x-85] ["TKS" + -42x29]]
+    "PMGRK" [["PPKKR" - "JNBTRK" * 2 + "JNBTRK"] ["SPNTRF" - "QBTT" / 2 + "QBTT"]]
+    "CSMP" [["NDH" - "PRBNQ" / 2 + "PRBNQ"] ["NVQ" - "PRBNQ" / 2 + "PRBNQ"]]
+    "NDH" [["CSMP" - "PRBNQ" * 2 + "PRBNQ"] ["HJR" - "JRNBK" / 2 + "JRNBK"]]
+    "FSR" [[17230x13996 - "TSVNGB" * 2 + "TSVNGB"]]
+    "TSVNGB" [[17230x13996 - "FSR" * 2 + "FSR"] ["STGFJM" - -283x55] ["GMHBB" - "FBNRDK" * 2 + "FBNRDK"]]
+    "TG" [["KDKKDH" - "RQPMW" / 2 + "RQPMW"] ["PFBGRG" + 12x-101]]
+    "KDKKDH" [["TG" - "RQPMW" * 2 + "RQPMW"] ["QRBVN" - 126x-162]]
+    "QFJHKP" [["HRR" + -173x17] ["MTCDD" - "CC" * 2 + "CC"]]
+    "JSP" [["JN" - "PSM" / 2 + "PSM"] ["NDNDGW" - "TMF" * 2 + "TMF"]]
+    "JN" [["JSP" - "PSM" * 2 + "PSM"] ["RNVN" - -96x-279]]
+    "PSM" [["JSP" - "JN" * 2 + "JN"] ["CBHBJK" + 96x279] ["TQP" - "CD" * 2 + "CD"]]
+    "MSTF" [["FWGQN" - "GHQNSS" / 2 + "GHQNSS"] ["KWVM" - "DTPRW" / 2 + "DTPRW"]]
+    "GS" [["JNHH" - -90x358] ["DGVR" - -90x358]]
+    "GKF" [[16500x14418 - "CSCTSD" * 2 + "CSCTSD"] ["QVJN" - "CSCTSD" * 2 + "CSCTSD"]]
+    "CSCTSD" [[16500x14418 - "GKF" * 2 + "GKF"] ["QVJN" - "GKF" * 2 + "GKF"]]
+    "NWCG" [["VTHW" + -136x280] ["SJBRCR" - "WB" / 2 + "WB"]]
+    "VTHW" [["NWCG" - -136x280] ["FNN" - -136x280]]
+    "PCMJR" [["CWGKST" + -15x-144] ["NBTDS" - "FNQRK" / 2 + "FNQRK"]]
+    "CWGKST" [["PCMJR" - -15x-144] ["RPGCR" - "KKCJ" / 2 + "KKCJ"]]
+    "CD" [["VKQCNN" - "DB" * 2 + "DB"] ["TQP" - "PSM" * 2 + "PSM"] ["BF" - -364x244]]
+    "WD" [["GBRJT" - "HTPP" * 2 + "HTPP"] ["NQHDN" - "RM" * 2 + "RM"] ["DSNMCS" - 383x98]]
+    "RBFT" [["CBWJ" - "QMNWT" / 2 + "QMNWT"] ["CVBV" - "CBWJ" / 2 + "CBWJ"]]
+    "CBWJ" [["RBFT" - "QMNWT" * 2 + "QMNWT"] ["RBFT" - "CVBV" * 2 + "CVBV"]]
+    "QMNWT" [["RBFT" - "CBWJ" * 2 + "CBWJ"] ["PW" - 55x-237]]
+    "SWD" [[17957x13010 - "MSHRKK" * 2 + "MSHRKK"] ["JT" + -143x8]]
+    "MSHRKK" [[17957x13010 - "SWD" * 2 + "SWD"] ["WG" - 143x-8]]
+    "VFD" [["CFM" - -101x113] ["CDJ" - -101x113]]
+    "KB" [["JDMPN" - "KST" / 2 + "KST"] ["CPDMJG" + 209x-190]]
+    "JDMPN" [["KB" - "KST" * 2 + "KST"] ["JPMWC" - 185x-52]]
+    "KST" [["KB" - "JDMPN" * 2 + "JDMPN"] ["JFK" + -185x52]]
+    "HJR" [["TMHT" + -125x-108] ["NDH" - "JRNBK" * 2 + "JRNBK"]]
+    "DDTN" [["MTKSNW" - "SD" / 2 + "SD"] ["HP" - "WT" * 2 + "WT"]]
+    "QVJN" [["FNGW" - "BBPRTR" * 2 + "BBPRTR"] ["CSCTSD" - "GKF" / 2 + "GKF"]]
+    "NQDKCP" [["PBRV" - "KKKJ" / 2 + "KKKJ"] ["DJNMMF" + 58x-41]]
+    "PBRV" [["NQDKCP" - "KKKJ" * 2 + "KKKJ"] ["MDRND" - "KKM" * 2 + "KKM"]]
+    "KKKJ" [["NQDKCP" - "PBRV" * 2 + "PBRV"] ["PDKPHC" - "KV" / 2 + "KV"]]
+    "DP" [["QV" + -296x131] ["SJBRCR" + -296x131]]
+    "QV" [["DP" - -296x131] ["PGW" - "NSRFJ" * 2 + "NSRFJ"]]
+    "HP" [["TN" - "VQFDRV" / 2 + "VQFDRV"] ["WT" - "DDTN" / 2 + "DDTN"]]
+    "TN" [["HP" - "VQFDRV" * 2 + "VQFDRV"] ["JNCPJ" - -10x202]]
+    "VQFDRV" [["HP" - "TN" * 2 + "TN"] ["JPVHFS" + 10x-202]]
+    "NW" [["DV" + -102x101] ["WS" - "GMSGJ" / 2 + "GMSGJ"]]
+    "DV" [["NW" - -102x101] ["JPW" - -102x101]]
+    "JT" [["SWD" - -143x8] ["MCVBNV" - "WG" * 2 + "WG"]]
+    "WV" [["TTGBG" - -297x186] ["KD" - -101x-47]]
+    "MKCHB" [["MBGWCR" - "WKSKT" / 2 + "WKSKT"]]
+    "BWDGHB" [[16782x14950 - "BRDHT" / 2 + "BRDHT"] ["BRDHT" - "GF" / 2 + "GF"]]
+    "BRDHT" [["BWDGHB" - "RVTK" * 2 + "RVTK"] ["BWDGHB" - "GF" * 2 + "GF"]]
+    "TVHSM" [["RQHFS" + -148x96] ["RRQSD" - "SBQ" * 2 + "SBQ"]]
+    "RQHFS" [["TVHSM" - -148x96] ["TGFK" - -148x96]]
+    "TGFK" [["VP" - "VMT" / 2 + "VMT"] ["RQHFS" + -148x96]]
+    "VP" [["TGFK" - "VMT" * 2 + "VMT"] ["SMJRW" + 185x283]]
+    "VMT" [["TGFK" - "VP" * 2 + "VP"] ["SWP" - -185x-283]]
+    "MKDMK" [["GSDJR" - "CHMR" / 2 + "CHMR"] ["VRQ" - "FDM" * 2 + "FDM"]]
+    "GSDJR" [["MKDMK" - "CHMR" * 2 + "CHMR"] ["KNGJSQ" - "CHMR" * 2 + "CHMR"]]
+    "CHMR" [["MKDMK" - "GSDJR" * 2 + "GSDJR"] ["KNGJSQ" - "GSDJR" * 2 + "GSDJR"]]
+    "FSWTHN" [["CTFBG" + -8x-328] ["WT" + 25x288] ["JQPM" - -47x239]]
+    "CTFBG" [["FSWTHN" - -8x-328]]
+    "BJKKWM" [["DDHQF" - "FWS" / 2 + "FWS"] ["VMGFB" - "SGM" / 2 + "SGM"]]
+    "PDKPHC" [["CR" - -97x-9] ["KKKJ" - "KV" * 2 + "KV"]]
+    "BSBRV" [["CSG" + 115x-122] ["KGF" - "WHJ" * 2 + "WHJ"]]
+    "GPP" [["MRK" - -90x-228] ["NKGM" - "VRGM" * 2 + "VRGM"]]
+    "WT" [["HP" - "DDTN" * 2 + "DDTN"] ["FSWTHN" - 25x288]]
+    "KT" [["BC" - "NVJGN" / 2 + "NVJGN"] ["QCCM" - "BM" * 2 + "BM"] ["JSSV" - "WCV" * 2 + "WCV"]]
+    "BC" [["KT" - "NVJGN" * 2 + "NVJGN"] [18339x12719 - "NVJGN" * 2 + "NVJGN"]]
+    "RR" [["WBNN" - "PDD" / 2 + "PDD"] ["QRBVN" - "PQFG" / 2 + "PQFG"]]
+    "WS" [["HMHMG" - "THMBT" * 2 + "THMBT"] ["NW" - "GMSGJ" * 2 + "GMSGJ"]]
+    "GCCSF" [["KJF" + -2x-143] ["GFFNVK" + -2x-143]]
+    "PGVG" [["RDR" - -12x-22] ["NFMSSD" - "RCCN" * 2 + "RCCN"]]
+    "TMF" [["NDNDGW" - "JSP" * 2 + "JSP"] ["WSVKPK" - "HTTB" / 2 + "HTTB"]]
+    "TQP" [["PSM" - "CD" / 2 + "CD"]]
+    "MTCKFB" [["KM" - "QMPCWH" / 2 + "QMPCWH"] ["PRSC" - "HPH" * 2 + "HPH"]]
+    "KM" [["MTCKFB" - "QMPCWH" * 2 + "QMPCWH"] ["BRFTN" - "QMPCWH" * 2 + "QMPCWH"]]
+    "QMPCWH" [["MTCKFB" - "KM" * 2 + "KM"] ["BRFTN" - "KM" * 2 + "KM"]]
+    "JJHJ" [["SCFJH" - "CFFWP" / 2 + "CFFWP"] ["GT" + -8x-302]]
+    "SCFJH" [["JJHJ" - "CFFWP" * 2 + "CFFWP"] ["NGTVS" - "CFFWP" * 2 + "CFFWP"]]
+    "CFFWP" [["JJHJ" - "SCFJH" * 2 + "SCFJH"] ["NGTVS" - "SCFJH" * 2 + "SCFJH"]]
+    "FKTBG" [["KQ" + -12x-17]]
+    "TCQ" [[17862x13221 - "RDQSVF" * 2 + "RDQSVF"] ["QMWRMF" - "WHPBM" / 2 + "WHPBM"] ["NVPMCT" - -144x80]]
+    "HTTB" [["RWMQCC" + 308x312] ["TMF" - "WSVKPK" * 2 + "WSVKPK"]]
+    "RWMQCC" [["HTTB" - 308x312] ["VQQ" - "CM" * 2 + "CM"]]
+    "RMS" [["CCCCT" - "TBCF" * 2 + "TBCF"] ["TT" + 204x57]]
+    "TBCF" [["CCCCT" - "RMS" * 2 + "RMS"] ["VB" - -204x-57]]
+    "TKS" [["FVB" - -42x29] [18530x12618 - "PT" * 2 + "PT"]]
+    "HBT" [["STHNS" - "CQR" / 2 + "CQR"] ["DWPNJ" - "DKKP" / 2 + "DKKP"]]
+    "STHNS" [["HBT" - "CQR" * 2 + "CQR"] ["CNJJBD" - "CQR" * 2 + "CQR"]]
+    "CQR" [["HBT" - "STHNS" * 2 + "STHNS"] ["CNJJBD" - "STHNS" * 2 + "STHNS"]]
+    "CJV" [["FQK" - "KQKNH" / 2 + "KQKNH"] ["PWKVM" - "RTHDC" / 2 + "RTHDC"]]
+    "FQK" [["CJV" - "KQKNH" * 2 + "KQKNH"] ["RGM" + 38x-43]]
+    "VC" [["CSD" + -99x15] ["QDKG" - -236x102]]
+    "CSD" [["VC" - -99x15] ["FW" + 277x13] ["SPWH" - "MRD" * 2 + "MRD"]]
+    "PPN" [["SHCW" - "RCGQJT" / 2 + "RCGQJT"] ["FNQRK" - "NBTDS" / 2 + "NBTDS"]]
+    "SHCW" [["PPN" - "RCGQJT" * 2 + "RCGQJT"] ["RQMDC" - "TPQQB" / 2 + "TPQQB"] ["DCM" + 109x-194]]
+    "SJBRCR" [["NWCG" - "WB" * 2 + "WB"] ["DP" - -296x131]]
+    "WB" [["NWCG" - "SJBRCR" * 2 + "SJBRCR"] ["KTDNQ" - "HHNFQ" * 2 + "HHNFQ"]]
+    "GRWR" [[18080x13840 - "TNK" * 2 + "TNK"] ["TDSR" - "TNK" * 2 + "TNK"]]
+    "TNK" [[18080x13840 - "GRWR" * 2 + "GRWR"] ["TDSR" - "GRWR" * 2 + "GRWR"]]
+    "DQTJR" [["JJ" - "BH" * 2 + "BH"] ["TT" - "VB" / 2 + "VB"]]
+    "RQCFKF" [["KQDD" - "SR" / 2 + "SR"] ["PKC" - "BJPF" / 2 + "BJPF"]]
+    "KQDD" [["RQCFKF" - "SR" * 2 + "SR"] [18702x14174 - "SR" * 2 + "SR"]]
+    "SR" [["RQCFKF" - "KQDD" * 2 + "KQDD"] [18702x14174 - "KQDD" * 2 + "KQDD"]]
+    "TDSR" [["KSBWHF" - "DK" * 2 + "DK"] ["GRWR" - "TNK" / 2 + "TNK"]]
+    "MJS" [["BPD" - "RWPMC" / 2 + "RWPMC"] ["MJJ" - "BPD" / 2 + "BPD"] ["BRG" - 57x406]]
+    "BPD" [["MJS" - "RWPMC" * 2 + "RWPMC"] ["MJS" - "MJJ" * 2 + "MJJ"]]
+    "MBFQMH" [["BBFWNV" + -65x363] [16684x13775 - "VJDNMD" / 2 + "VJDNMD"] ["BVCSW" - "VJDNMD" / 2 + "VJDNMD"]]
+    "BBFWNV" [["MBFQMH" - -65x363]]
+    "HGHK" [["NS" - "JTM" / 2 + "JTM"] ["BHGTC" - "FFHP" * 2 + "FFHP"]]
+    "NQHDN" [["CBDHWG" - "MV" * 2 + "MV"] ["THQNH" - "KVM" / 2 + "KVM"] ["RM" - "WD" / 2 + "WD"]]
+    "VQDV" [["TJWP" - "GSDGBD" / 2 + "GSDGBD"] ["DJQ" - "GTGQC" * 2 + "GTGQC"]]
+    "TJWP" [["VQDV" - "GSDGBD" * 2 + "GSDGBD"] [17152x14380 - "GSDGBD" * 2 + "GSDGBD"]]
+    "GSDGBD" [["VQDV" - "TJWP" * 2 + "TJWP"] [17152x14380 - "TJWP" * 2 + "TJWP"]]
+    "CM" [["WSVKPK" + -308x-312] ["VQQ" - "RWMQCC" * 2 + "RWMQCC"]]
+    "WSVKPK" [["CM" - -308x-312] ["TMF" - "HTTB" * 2 + "HTTB"]]
+    "JSFGB" [["KGTSDB" + -296x84] ["KHTNBH" - -197x-109]]
+    "TBC" [["FJ" - "FFF" / 2 + "FFF"] ["DTCW" - "BMN" * 2 + "BMN"]]
+    "CPBKWG" [["HMSTVC" - "QSQD" * 2 + "QSQD"] ["KGN" - "GDMQDT" * 2 + "GDMQDT"]]
+    "SPNTRF" [["PMGRK" - "QBTT" * 2 + "QBTT"] ["NSGFM" - "QBTT" * 2 + "QBTT"]]
+    "QBTT" [["PMGRK" - "SPNTRF" * 2 + "SPNTRF"] ["NSGFM" - "SPNTRF" * 2 + "SPNTRF"]]
+    "WRWKMT" [[18802x13821 - "QNM" * 2 + "QNM"] ["SVS" - "MHPJT" * 2 + "MHPJT"]]
+    "CDJ" [["JP" - -218x-283] ["VFD" + -101x113]]
+    "CBRP" [["FQNF" + 88x-182]]
+    "GT" [["JJHJ" - -8x-302] ["MTCDD" - "SHRN" / 2 + "SHRN"]]
+    "KQS" [["TRD" - "FTDHFN" / 2 + "FTDHFN"] ["HCR" + 111x58]]
+    "MCVBNV" [["WG" - "JT" / 2 + "JT"] ["PGVDP" - "NDS" / 2 + "NDS"]]
+    "WG" [["MCVBNV" - "JT" * 2 + "JT"] ["MSHRKK" + 143x-8]]
+    "TM" [["JMQJPC" - "GNWTFF" * 2 + "GNWTFF"] ["WDJC" - 94x-132]]
+    "KVCSQ" [["NQRPV" + -277x-127] ["RJVB" - "QK" * 2 + "QK"]]
+    "NQRPV" [["KVCSQ" - -277x-127] ["KKK" - -277x-127]]
+    "DTHW" [["CFT" + 0x27] ["SBN" - "SDSTWV" * 2 + "SDSTWV"]]
+    "DWPNJ" [["HBT" - "DKKP" * 2 + "DKKP"] ["QDNTMN" + -37x-272]]
+    "MT" [["NSB" - "SPPMM" * 2 + "SPPMM"] ["KGB" - -99x-176]]
+    "KV" [["KKKJ" - "PDKPHC" * 2 + "PDKPHC"] ["FBK" + 97x9]]
+    "PJQ" [["RJVB" + -101x-107]]
+    "RJVB" [["PJQ" - -101x-107] ["QK" - "CNJJBD" / 2 + "CNJJBD"] ["QK" - "KVCSQ" / 2 + "KVCSQ"]]
+    "DJQ" [["GTGQC" - "VQDV" / 2 + "VQDV"] ["GTGQC" - "GMFTG" / 2 + "GMFTG"]]
+    "GTGQC" [["DJQ" - "VQDV" * 2 + "VQDV"] ["DJQ" - "GMFTG" * 2 + "GMFTG"]]
+    "KQTTQ" [["HHNFQ" - "VKD" / 2 + "VKD"] ["VKD" - "PM" / 2 + "PM"]]
+    "HHNFQ" [["KQTTQ" - "VKD" * 2 + "VKD"] ["KTDNQ" - "WB" * 2 + "WB"]]
+    "VKD" [["KQTTQ" - "HHNFQ" * 2 + "HHNFQ"] ["KQTTQ" - "PM" * 2 + "PM"]]
+    "NSGFM" [["QBTT" - "SPNTRF" / 2 + "SPNTRF"] ["GNKHVG" - -90x-92]]
+    "RNSGT" [["HNRT" - "HH" / 2 + "HH"] ["HNRT" - "DHRP" / 2 + "DHRP"]]
+    "HNRT" [["RNSGT" - "HH" * 2 + "HH"] ["RNSGT" - "DHRP" * 2 + "DHRP"]]
+    "RQMDC" [["SHCW" - "TPQQB" * 2 + "TPQQB"] ["GNWC" - "CDS" / 2 + "CDS"] ["GNWC" - "KSG" / 2 + "KSG"]]
+    "TPQQB" [["SHCW" - "RQMDC" * 2 + "RQMDC"]]
+    "FJVMQ" [["MRKB" + 235x189] ["DTCW" - "S" * 2 + "S"] ["TDT" - "CCCCT" * 2 + "CCCCT"]]
+    "MRKB" [["FJVMQ" - 235x189] ["WQMGPC" - "CWWJ" * 2 + "CWWJ"]]
+    "DCM" [[16732x14575 - "FDMQNV" * 2 + "FDMQNV"] ["SHCW" - 109x-194]]
+    "JPW" [["DV" + -102x101] ["HFGN" + 304x-119]]
+    "SWP" [["VMT" + -185x-283] ["MVPV" - "SMJRW" * 2 + "SMJRW"]]
+    "KGF" [["NNNP" + -86x-32] ["WHJ" - "BSBRV" / 2 + "BSBRV"]]
+    "PFBGRG" [["TG" - 12x-101] ["HSGC" - 14x244]]
+    "QDKG" [["HBCCTW" + -236x102] ["VC" + -236x102]]
+    "HBCCTW" [["QDKG" - -236x102] ["HHBVKB" + -23x-85]]
+    "JRNBK" [["GNRFPM" - 125x108] ["NDH" - "HJR" * 2 + "HJR"]]
+    "QRF" [["TWFRS" - "DSJNBS" / 2 + "DSJNBS"] ["NDTQ" - "DSVWGR" * 2 + "DSVWGR"]]
+    "PM" [["KQTTQ" - "VKD" * 2 + "VKD"] ["JBTCRG" - "RQ" * 2 + "RQ"] ["MPP" - 11x-127]]
+    "CNJJBD" [["STHNS" - "CQR" / 2 + "CQR"] ["RJVB" - "QK" * 2 + "QK"]]
+    "MDRND" [["BBCNBC" - "KKM" / 2 + "KKM"] ["FCV" - "DJDTVR" / 2 + "DJDTVR"] ["KKM" - "PBRV" / 2 + "PBRV"]]
+    "BBCNBC" [["MDRND" - "KKM" * 2 + "KKM"] ["HRR" - "T" / 2 + "T"]]
+    "KKM" [["MDRND" - "BBCNBC" * 2 + "BBCNBC"] ["MDRND" - "PBRV" * 2 + "PBRV"]]
+    "KTDNQ" [["WB" - "HHNFQ" / 2 + "HHNFQ"] ["TFBW" - "HRMMCW" / 2 + "HRMMCW"]]
+    "VB" [["TBCF" + -204x-57] ["DQTJR" - "TT" * 2 + "TT"]]
+    "TQ" [["KDJD" - "KWSFF" * 2 + "KWSFF"] ["PSG" + -45x-173]]
+    "BVCSW" [["NSKT" + -225x-148] ["MBFQMH" - "VJDNMD" * 2 + "VJDNMD"]]
+    "NSKT" [["BVCSW" - -225x-148] ["DMQRD" - "PTMVC" / 2 + "PTMVC"]]
+    "VQQ" [["DCDPF" - "QBCH" / 2 + "QBCH"] ["CM" - "RWMQCC" / 2 + "RWMQCC"]]
+    "DNRG" [["WQMGPC" + 191x-287]]
+    "NDTQ" [["QRF" - "DSVWGR" / 2 + "DSVWGR"] ["QTT" - "VTNJWS" * 2 + "VTNJWS"]]
+    "JBTCRG" [["PM" - "RQ" / 2 + "RQ"]]
+    "SPDNT" [["BPB" - -195x226] ["TQPC" - 48x-78]]
+    "QMWRMF" [["TCQ" - "WHPBM" * 2 + "WHPBM"]]
+    "GMFTG" [["DJQ" - "GTGQC" * 2 + "GTGQC"] ["VTW" + -98x-370]]
+    "KJ" [["FRWW" - "MRJFB" / 2 + "MRJFB"] ["JNHH" - 132x-356]]
+    "FRWW" [["KJ" - "MRJFB" * 2 + "MRJFB"] ["HSGC" - "MRJFB" * 2 + "MRJFB"]]
+    "MRJFB" [["KJ" - "FRWW" * 2 + "FRWW"] ["HSGC" - "FRWW" * 2 + "FRWW"]]
+    "NCD" [["WNGF" - "RCB" * 2 + "RCB"] ["PSQ" - "QB" / 2 + "QB"]]
+    "THQNH" [["NQHDN" - "KVM" * 2 + "KVM"] ["HTCWPV" + -6x30] ["DTNH" - -249x-67]]
+    "KVM" [["NQHDN" - "THQNH" * 2 + "THQNH"]]
+    "KPFQH" [["BWJQ" - "FPNDKH" / 2 + "FPNDKH"] ["CMC" - "PBK" / 2 + "PBK"]]
+    "FPNDKH" [["KPFQH" - "BWJQ" * 2 + "BWJQ"] ["GPHGBB" - "BWJQ" * 2 + "BWJQ"]]
+    "KWCCP" [["DKMVM" - "VBTSGV" * 2 + "VBTSGV"] [18064x13449 - "VBTSGV" * 2 + "VBTSGV"]]
+    "VBTSGV" [["DKMVM" - "KWCCP" * 2 + "KWCCP"] [18064x13449 - "KWCCP" * 2 + "KWCCP"]]
+    "PKPSJ" [["DJNMMF" + 58x-41] ["KNGJSQ" + -256x-261]]
+    "DJNMMF" [["PKPSJ" - 58x-41] ["NQDKCP" - 58x-41]]
+    "WVBCGR" [["HWCMP" - "WNT" * 2 + "WNT"] ["WNTM" - "NVQ" / 2 + "NVQ"]]
+    "CVBV" [["RBFT" - "CBWJ" * 2 + "CBWJ"] ["TBG" - "JFWQMJ" * 2 + "JFWQMJ"]]
+    "HMSJC" [["VQSCC" - 151x255] ["BSPC" - "GPKFCW" * 2 + "GPKFCW"]]
+    "DHRP" [["RNSGT" - "HNRT" * 2 + "HNRT"] ["JKT" - -106x161]]
+    "NVPMCT" [["RWT" + -144x80] ["TCQ" + -144x80]]
+    "TT" [["RMS" - 204x57] ["DQTJR" - "VB" * 2 + "VB"]]
+    "CSNKR" [["PKJJS" - "JNN" / 2 + "JNN"] ["KGMFQ" + 205x-117]]
+    "PKJJS" [["CSNKR" - "JNN" * 2 + "JNN"] ["RNB" - "JNN" * 2 + "JNN"]]
+    "JNN" [["CSNKR" - "PKJJS" * 2 + "PKJJS"] ["RNB" - "PKJJS" * 2 + "PKJJS"]]
+    "GPS" [["MJWV" - "BNF" / 2 + "BNF"] [16625x14190 - "CSP" * 2 + "CSP"]]
+    "MJWV" [["GPS" - "BNF" * 2 + "BNF"] ["MPQFQP" - "HMHMG" / 2 + "HMHMG"] ["MVPV" - "BNF" * 2 + "BNF"]]
+    "BNF" [["GPS" - "MJWV" * 2 + "MJWV"] ["MVPV" - "MJWV" * 2 + "MJWV"]]
+    "GNWC" [["RQMDC" - "CDS" * 2 + "CDS"] ["RQMDC" - "KSG" * 2 + "KSG"]]
+    "CDS" [["RQMDC" - "GNWC" * 2 + "GNWC"] ["DBDWD" - "QVTVV" / 2 + "QVTVV"]]
+    "DTNH" [["FJ" + -249x-67] ["THQNH" + -249x-67]]
+    "GDMQDT" [["KGN" - "JKT" * 2 + "JKT"] ["KGN" - "CPBKWG" * 2 + "CPBKWG"]]
+    "JKT" [["KGN" - "GDMQDT" * 2 + "GDMQDT"] ["DHRP" + -106x161]]
+    "QCCM" [["BM" - "KT" / 2 + "KT"]]
+    "NRKR" [["DDG" + 117x35]]
+    "MPP" [["FQNF" + 11x-127] ["PM" + 11x-127]]
+    "VW" [["MHNMS" + -297x46] ["CVPKCG" + 171x30]]
+    "MHNMS" [["VW" - -297x46] ["MRK" - -297x46]]
+    "CSP" [["FS" - "HJVPTJ" * 2 + "HJVPTJ"] [16625x14190 - "GPS" * 2 + "GPS"]]
+    "MJJ" [["MJS" - "BPD" * 2 + "BPD"] ["NWCWHR" - "KFVHP" * 2 + "KFVHP"]]
+    "DJV" [["FVDD" - "TJ" * 2 + "TJ"] ["FJCHGR" + -147x-24]]
+    "TJ" [["FVDD" - "DJV" * 2 + "DJV"] ["WHPBM" - "CFV" * 2 + "CFV"]]
+    "JQPM" [["FSWTHN" + -47x239] ["JTBHW" + -47x239]]
+    "WNTM" [["WVBCGR" - "NVQ" * 2 + "NVQ"] ["MJQWNQ" - -159x255]]
+    "NVQ" [["WVBCGR" - "WNTM" * 2 + "WNTM"] ["CSMP" - "PRBNQ" * 2 + "PRBNQ"]]
+    "FCV" [["MDRND" - "DJDTVR" * 2 + "DJDTVR"] ["FJCCH" - "TJRCH" * 2 + "TJRCH"] ["PKC" - 260x86]]
+    "DJDTVR" [["MDRND" - "FCV" * 2 + "FCV"]]
+    "NBTDS" [["PCMJR" - "FNQRK" * 2 + "FNQRK"] ["PPN" - "FNQRK" * 2 + "FNQRK"]]
+    "FNQRK" [["PCMJR" - "NBTDS" * 2 + "NBTDS"] ["PPN" - "NBTDS" * 2 + "NBTDS"]]
+    "HDSWQ" [[18111x13335 - "SHGW" * 2 + "SHGW"] ["HCWHDC" + 69x124]]
+    "CMC" [["KPFQH" - "PBK" * 2 + "PBK"] ["DVMTWQ" - "PBK" * 2 + "PBK"]]
+    "PBK" [["KPFQH" - "CMC" * 2 + "CMC"] ["DVMTWQ" - "CMC" * 2 + "CMC"]]
+    "SBMMDT" [["TNDDG" - "CPFPBK" * 2 + "CPFPBK"]]
+    "JCCBDS" [["QDNTMN" - -69x-9]]
+    "BTSDD" [["VGS" - "JJFPW" * 2 + "JJFPW"] ["MJDJ" + 146x-140]]
+    "HSGC" [["FRWW" - "MRJFB" / 2 + "MRJFB"] ["PFBGRG" + 14x244]]
+    "PGW" [["QV" - "NSRFJ" / 2 + "NSRFJ"] [18070x12249 - "NSRFJ" / 2 + "NSRFJ"]]
+    "NSRFJ" [["PGW" - "QV" * 2 + "QV"] ["PGW" - "FJD" * 2 + "FJD"]]
+    "DNNBJ" [["HPNC" + 461x-75] ["X" - -84x-101]]
+    "HPNC" [["DNNBJ" - 461x-75] ["SPWH" - 461x-75]]
+    "VRQ" [["JKGVW" - "RWDSJR" / 2 + "RWDSJR"] ["MKDMK" - "FDM" / 2 + "FDM"]]
+    "QJPP" [[17539x13009 - "HGV" * 2 + "HGV"] ["QVTVV" + -253x124]]
+    "X" [["DNNBJ" + -84x-101]]
+    "QVTVV" [["QJPP" - -253x124] ["CDS" - "DBDWD" * 2 + "DBDWD"]]
+    "RNB" [["PKJJS" - "JNN" / 2 + "JNN"] ["WMJ" - "WRW" * 2 + "WRW"]]
+    "BRG" [["MJS" + 57x406]]
+    "SMDG" [["GFFNVK" - "DQ" / 2 + "DQ"]]
+    "RRQSD" [["TVHSM" - "SBQ" / 2 + "SBQ"] ["KNQWGG" - -166x-167]]
+    "QK" [["RJVB" - "CNJJBD" * 2 + "CNJJBD"] ["RJVB" - "KVCSQ" * 2 + "KVCSQ"]]
+    "KNGJSQ" [["GSDJR" - "CHMR" / 2 + "CHMR"] ["PKPSJ" - -256x-261]]
+    "DTCW" [["S" - "FJVMQ" / 2 + "FJVMQ"] ["TBC" - "BMN" / 2 + "BMN"]]
+    "S" [["DTCW" - "FJVMQ" * 2 + "FJVMQ"] ["CWWJ" - -235x-189]]
+    "VJDNMD" [["MBFQMH" - "WPQH" * 2 + "WPQH"] ["MBFQMH" - "BVCSW" * 2 + "BVCSW"]]
+    "CWWJ" [["S" + -235x-189] ["WQMGPC" - "MRKB" * 2 + "MRKB"]]
+    "GNKHVG" [["JBQKBC" - 52x111] ["NSGFM" + -90x-92]]
+    "CGPDJS" [[17471x13328 - "BVRDJP" * 2 + "BVRDJP"] ["BJHCSN" + -315x-12]]
+    "BVRDJP" [[17471x13328 - "CGPDJS" * 2 + "CGPDJS"] ["SMDPQ" - 315x12]]
+    "MTCDD" [["GT" - "SHRN" * 2 + "SHRN"] ["QFJHKP" - "CC" / 2 + "CC"]]
+    "MJQWNQ" [["WNTM" + -159x255] ["CFM" - "DVMTWQ" / 2 + "DVMTWQ"]]
+    "T" [["CC" + 173x-17] ["BBCNBC" - "HRR" * 2 + "HRR"]]
+    "CC" [["T" - 173x-17] ["MTCDD" - "QFJHKP" * 2 + "QFJHKP"]]
+    "TDT" [["CCCCT" - "FJVMQ" / 2 + "FJVMQ"]]
+    "RJWJV" [["KWVM" - 99x-165]]
+    "TGP" [["WTPR" + -10x-50] ["PDST" - "VGPTSW" * 2 + "VGPTSW"]]
+    "PGVDP" [["MCVBNV" - "NDS" * 2 + "NDS"] ["JVFP" - "NDS" * 2 + "NDS"]]
+    "NDS" [["MCVBNV" - "PGVDP" * 2 + "PGVDP"] ["JVFP" - "PGVDP" * 2 + "PGVDP"]]
+    "MPQFQP" [["MJWV" - "HMHMG" * 2 + "HMHMG"]]
+    "MVPV" [["MJWV" - "BNF" / 2 + "BNF"] ["SWP" - "SMJRW" / 2 + "SMJRW"]]
+    "QRBVN" [["KDKKDH" + 126x-162] ["RR" - "PQFG" * 2 + "PQFG"]]
+    "BHGTC" [["FFHP" - "JB" / 2 + "JB"] ["HGHK" - "FFHP" / 2 + "FFHP"]]
+    "FFHP" [["BHGTC" - "JB" * 2 + "JB"] ["BHGTC" - "HGHK" * 2 + "HGHK"]]
+    "GPSP" [["FCCWGN" - "RCC" / 2 + "RCC"]]
+    "PRSC" [["HPH" - "SHSCK" / 2 + "SHSCK"] ["HPH" - "MTCKFB" / 2 + "MTCKFB"]]
+    "CFQVV" [["GBHBN" + -396x-305] ["JVFP" + -396x-305]]
+    "GBHBN" [["CFQVV" - -396x-305] ["WJGN" + -329x306]]
+    "GSHQ" [["QGDQCD" - "BVWTTK" / 2 + "BVWTTK"] ["QGDQCD" - "CT" / 2 + "CT"]]
+    "QGDQCD" [["GSHQ" - "BVWTTK" * 2 + "BVWTTK"] ["GSHQ" - "CT" * 2 + "CT"]]
+    "WSRHF" [["KKCJ" - "NCTNRC" * 2 + "NCTNRC"]]
+    "NCTNRC" [["KKCJ" - "WSRHF" * 2 + "WSRHF"] [17948x12500 - "JQDKHN" * 2 + "JQDKHN"] ["FNN" - "JQDKHN" * 2 + "JQDKHN"]]
+    "NFQGP" [["BBKNDW" - "KFVF" * 2 + "KFVF"] ["TMMFRB" - "HVGCSF" * 2 + "HVGCSF"]]
+    "TBG" [["JFWQMJ" - "CVBV" / 2 + "CVBV"] ["JFWQMJ" - "GQRSPJ" / 2 + "GQRSPJ"]]
+    "JFWQMJ" [["TBG" - "CVBV" * 2 + "CVBV"] ["TBG" - "GQRSPJ" * 2 + "GQRSPJ"]]
+    "MJDJ" [["BTSDD" - 146x-140] [16262x14684 - "QDTHW" * 2 + "QDTHW"]]
+    "SMJRW" [["VP" - 185x283] ["MVPV" - "SWP" * 2 + "SWP"]]
+    "JVFP" [["CFQVV" - -396x-305] ["PGVDP" - "NDS" / 2 + "NDS"]]
+    "SDSTWV" [["SBN" - "DTHW" * 2 + "DTHW"] ["NCQSH" - 0x-27]]
+    "DRC" [["GSMH" - "QHGFCR" / 2 + "QHGFCR"] ["GSMH" - "SQC" / 2 + "SQC"]]
+    "GSMH" [["DRC" - "QHGFCR" * 2 + "QHGFCR"] ["DRC" - "SQC" * 2 + "SQC"]]
+    "JQDKHN" [[17948x12500 - "NCTNRC" * 2 + "NCTNRC"] ["FNN" - "NCTNRC" * 2 + "NCTNRC"]]
+    "DVMTWQ" [["PBK" - "CMC" / 2 + "CMC"] ["MJQWNQ" - "CFM" * 2 + "CFM"]]
+    "KNQWGG" [["RRQSD" + -166x-167] ["VM" + -166x-167]]
+    "PWKVM" [[18654x13247 - "RTHDC" * 2 + "RTHDC"] ["CJV" - "RTHDC" * 2 + "RTHDC"]]
+    "RTHDC" [[18654x13247 - "PWKVM" * 2 + "PWKVM"] ["CJV" - "PWKVM" * 2 + "PWKVM"]]
+    "DSNMCS" [["WD" + 383x98]]
+    "QJQBV" [[16572x14166 - "DKMVM" / 2 + "DKMVM"]]
+    "SQC" [["DRC" - "GSMH" * 2 + "GSMH"] ["KDNTT" + 18x-251]]
+    "PKC" [["RQCFKF" - "BJPF" * 2 + "BJPF"] ["FCV" + 260x86]]
+    "TRBVW" [["BST" - "VVQ" * 2 + "VVQ"]]
+    "MRD" [["SPWH" - "CSD" * 2 + "CSD"]]
+    "WNQ" [["HTCWPV" - "BPFH" * 2 + "BPFH"]]
+]
+19959x11185
+DNNBJ + -84x-101
+[["DNNBJ" + -84x-101]]
+look for X-coordinates:  none :(
