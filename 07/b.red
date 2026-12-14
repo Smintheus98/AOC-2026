@@ -1,222 +1,167 @@
 Red [
     Title:          {Advent of Code solution}
     Author:         {Yannic Kitten}
-    File:           %a.red
-    Note:           {}
-    Needs: 'view
+    File:           %b.red
+    Note:           {Final try using an equation system}
 ]
 
 #include %../lib/parsecli.red
 #include %../lib/utils.red
 
 character: charset [#"A" - #"Z"]
-identifier: [some character]
+ident: [some character]
 digit: charset [#"0" - #"9"]
 number: [[ "+" | "-" | "" ] some digit]
+coordinate: [number "," number]
 
-table-add: function [
-    tbl [map!]
-    key [string!]
-    value [pair! block!]
+coord-to-point: function [
+    coord [string!]
+    return: [point2D!]
 ] [
-    tbl/:key: case [
-        pair! = type? value     [value]
-        pair! = type? tbl/:key  [tbl/:key]
-        none? tbl/:key          [reduce [ value ]]
-        true                    [append/only tbl/:key value] ; block! when tbl/:key not empty
-    ]
+    parts: split coord #","
+    as-point2D  to-integer parts/1  to-integer parts/2
 ]
 
-to-table: function [
-    raw [block!] {block! of lines (string!)}
-    return: [map!]
+build-equation-system: function [
+    relations [block!] {block! of lines (string!)}
+    return: [map!] {map! of A, x and b, where:
+        - A is a matrix (block! of block!)
+        - x is a list of variables (block!)
+        - b is a list of rhs scalar values (block!)
+    }
 ] [
-    res: copy #[]
-    foreach line raw [
-        parse line [
-            copy name some identifier ; copy identifier at the front into variable `name`
-            space "is" space          ; next word always is "is"
-            [ "at" space copy x number "," copy y number ; match "at 123,456"
-                (table-add res name as-pair to-integer x to-integer y) ; put the position into the map
-            | copy x number "," copy y number space "from" space copy a identifier ; match "-123,+456 from A"
-                (table-add res name compose [(a) + (as-pair to-integer x to-integer y)]) ; put a block with unknown variable into the map
-                (table-add res a compose [(name) - (as-pair to-integer x to-integer y)]) ; put its counter argument to the map
-            | "between" space copy a identifier space "and" space copy b identifier ; match "between A and B"
-                (table-add res name compose [(a) - (b) / 2 + (b)]) ; put a block of unknown variables into the map
-                (table-add res a compose [(name) - (b) * 2 + (b)]) ; put a block of unknown variables into the map
-                (table-add res b compose [(name) - (a) * 2 + (a)]) ; put a block of unknown variables into the map
+    ; obtain infos on the system, by parsing the given relations
+    vars: copy []
+    eq: copy []
+    foreach line relations [
+        parse line rule: [
+            copy name some ident ; copy identifier at the front into variable `name`
+            " is " ; next word always is "is"
+            [ "at " copy coord coordinate ; match "at 123,456"
+                (append/only eq compose/deep [A: [ 1 ] x: [(name)] b: (coord-to-point coord)])
+                (append vars name)
+            | copy coord coordinate " from " copy a ident ; match "-123,+456 from A"
+                (append/only eq compose/deep [A: [ 1 -1 ] x: [(name) (a)] b: (coord-to-point coord)])
+                (append vars reduce [name a])
+            | "between " copy a ident " and " copy b ident ; match "between A and B"
+                (append/only eq compose/deep [A: [ 1 -0.5 -0.5 ] x: [(name) (a) (b)] b: (0, 0)])
+                (append vars reduce [name a b])
             ]
         ]
     ]
-    return res
+
+    ; build system: A * vars = b
+    vars: unique vars
+    A: copy []
+    b: copy []
+
+    repeat i length? eq [
+        append b eq/:i/b
+        append/only A  (append/dup (copy []) 0.0 (length? vars))
+        repeat k length? eq/:i/x [
+            j: index? find vars eq/:i/x/:k
+            A/:i/:j: to-float eq/:i/A/:k
+        ]
+    ]
+    return to-map reduce ['A A 'x vars 'b b]
 ]
 
-comment {
-evaluate: function [
-    tbl [map!]
-    key [string!]
-    /rec avoid [block!]
-    return: [pair! none!]
+swap-rows: function [
+    v [block!]
+    i [integer!]
+    j [integer!]
 ] [
-    avoid: either rec [avoid][copy []]
-    if find avoid key [return none]
-
-    if any [none? tbl/:key  pair! = type? tbl/:key] [
-        return tbl/:key
-    ]
-    ; else block!
-    foreach args tbl/:key [
-        write-back: true
-        forall args [
-            if string! = type? first args [
-                args/1: evaluate/rec tbl first args append copy avoid key
-                if args/1 = none [write-back: false break]
-            ]
-            if none? first args [write-back: false break]
-        ]
-        if write-back [return tbl/:key: do args]
-    ]
-    return none
-]
-}
-
-comment {
-eval-block: function [
-    tbl [map!]
-    argument [block!]
-    avoid [block!]
-    return: [pair! none!]
-] [
-    forall argument [
-        if none? argument/1 [
-            return none
-        ]
-        if string! = type? argument/1 [
-            argument/1: evaluate/rec tbl argument/1 avoid
-            if none? argument/1 [ return none ]
-        ]
-    ]
-    return do argument
+    tmp: v/:i
+    v/:i: v/:j
+    v/:j: tmp
 ]
 
-evaluate: function [
-    tbl [map!]
-    key [string!]
-    /rec avoid [block!]
-    return: [pair! none!]
+swap-columns: function [
+    v [block!]
+    i [integer!]
+    j [integer!]
 ] [
-    avoid: either rec [avoid][copy []]
-    if find avoid key [return none]
-
-    val: select tbl key
-    either (any [none? val  pair! = type? val]) [ ; trivial value
-        return val
-    ] [ ; non-trivial value
-        foreach arg val [
-            ret: eval-block tbl arg append copy avoid key
-            unless none? ret [
-                return tbl/:key: ret
-            ]
-        ]
-        return tbl/:key: none
+    forall v [
+        tmp: v/1/:i
+        v/1/:i: v/1/:j
+        v/1/:j: tmp
     ]
 ]
-}
 
-try-solve: function [
-    argument [block!]
-    known [map!]
-    return: [pair! none!]
+solve: function [
+    sys [map!] {Equation system of A, x, b}
+    for [string!]
+    return: [point2D!]
 ] [
-    forall argument [
-        if string! = type? argument/1 [
-            either val: select known argument/1 [
-                argument/1: val
-            ] [
-                return none
-            ]
-        ]
-    ]
-    return do argument
-]
-
-bottom-up: function [
-    tbl [map!]
-    rounds [integer!]
-    return: [map!]
-] [
-    known: to-map collect [
-        foreach key keys-of tbl [
-            if pair! = type? tbl/:key [
-                keep reduce [key tbl/:key]
-                remove/key tbl key
-            ]
-        ]
-    ]
-    repeat i rounds [
-        new-found: to-map collect [
-            foreach key keys-of tbl [
-                foreach arg tbl/:key [
-                    ret: try-solve arg known 
-                    if ret [
-                        keep reduce [key ret]
-                        remove/key tbl key
-                        break
-                    ]
+    A: sys/A
+    b: sys/b
+    ; Gauss
+    repeat r max-row: length? A [
+        ; swap lines if 0 on diagonal (currently assuming it's possible)
+        if zero? A/:r/:r [
+            ; swap rows
+            k: step rr r + 1 length? A [
+                unless zero? A/:rr/:r [
+                    break/return rr
                 ]
             ]
+            either none? k [
+                max-row: r
+                break
+            ] [
+                swap-rows A r k
+                swap-rows b r k
+            ]
         ]
-        ;if empty? new-found [print i break]
-        extend known new-found
+        ; modify all following rows
+        step rr r + 1 length? A [
+            factor: A/:rr/:r / A/:r/:r
+            step c r length? sys/x [
+                A/:rr/:c: A/:rr/:c - (A/:r/:c * factor)
+            ]
+            b/:rr: b/:rr - (b/:r * factor)
+        ]
     ]
-    print i
-    return known
+    ; Jordan
+    ;step/down r 1 max-row [
+    ;    b/:r: b/:r / A/:r/:r
+    ;    A/:r/:r: 1.0
+    ;    step rr 1 r - 1 [
+    ;        factor: A/:rr/:r / A/:r/:r
+    ;        step c r length? sys/x [
+    ;            A/:rr/:c: A/:rr/:c - (A/:r/:c * factor)
+    ;        ]
+    ;        b/:rr: b/:rr - (b/:r * factor)
+    ;    ]
+    ;]
+    print-matrix A
+    probe b
+    k: index? find sys/x for
+    pick b k
+]
+
+print-matrix: function [
+    A [block!]
+] [
+    print rejoin collect [
+        keep reduce ["[" newline]
+        repeat i n: length? A [
+            keep "  [ "
+            repeat j m: length? A/:i [
+                keep reduce [ pad/left A/:i/:j 6 " "]
+            ]
+            keep reduce ["]" newline]
+        ]
+        keep "]"
+    ]
 ]
 
 main: does [
-    tbl: to-table read/lines get-input-file
-    at-start: mold select tbl "X"
+    relations: read/lines get-input-file
 
-    ;probe tbl
-    ;print evaluate tbl "SHOVEL"
-    ;print evaluate tbl "X"
-    known: bottom-up tbl 100
-    probe known
-    probe tbl
-    print any[select tbl "SHOVEL"  select known "SHOVEL"]
-    print any[select tbl "X"  select known "X"]
-    print at-start
-
-    prin "look for X-coordinates: "
-    foreach [k v] known [
-        if (to-logic all [
-            find values-of known v - 1
-            find values-of known v + 1
-            find values-of known v + -1x1
-            find values-of known v + 1x-1
-        ]) or (to-logic all [
-            find values-of known v - 1x0
-            find values-of known v - 0x1
-            find values-of known v + 1x0
-            find values-of known v + 0x1
-        ]) [
-            print ["true for " k " at " v]
-        ]
-    ]
-    print " none :("
-    
-    min-x: none foreach v values-of known [ min-x: either min-x [min min-x v/x][v/x] ]
-    min-y: none foreach v values-of known [ min-y: either min-y [min min-y v/y][v/y] ]
-    max-x: none foreach v values-of known [ max-x: either max-x [max max-x v/x][v/x] ]
-    max-y: none foreach v values-of known [ max-y: either max-y [max max-y v/y][v/y] ]
-    print ["range: " mn: as-pair min-x min-y " to " mx: as-pair max-x max-y " diff " size: mx - mn]
-    img: make image! reduce [size + 1 black]
-    foreach v values-of known [
-        coord: v - mn + 1
-        img/:coord: red
-    ]
-    save/as %out.png img 'png
-
+    probe sys: build-equation-system relations
+    print solve sys "SHOVEL" ; for example2: (10185, 13797), for input: (19959, 11185)
+    ;print solve sys "X" ; for example2: (9970, 13872)
 ]
 
 main
