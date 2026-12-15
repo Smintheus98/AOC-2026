@@ -2,7 +2,13 @@ Red [
     Title:          {Advent of Code solution}
     Author:         {Yannic Kitten}
     File:           %b.red
-    Note:           {Final try using an equation system}
+    Note:           {
+        Final try using an equation system
+        -> works but takes very long! about 7:30 minutes
+        - should be compiled for better performance!
+        TODO:
+            - maybe accelerate using Red/System?
+    }
 ]
 
 #include %../lib/parsecli.red
@@ -88,56 +94,73 @@ swap-columns: function [
     ]
 ]
 
+pivot: function [
+    sys [map!] {A, x, b}
+    d [integer!] {diagonal index}
+    return: [logic!]
+] [
+    if zero? sys/A/:d/:d [
+        ; try find row
+        repeat i (length? sys/A) - d [ ; step function does not work here properly, as it swallows the return
+            k: i + d
+            unless zero? sys/A/:k/:d [
+                swap-rows sys/A d k
+                swap-rows sys/b d k
+                return true
+            ]
+        ]
+        ; try find column
+        repeat i (length? sys/A/:d) - d [
+            k: i + d
+            unless zero? sys/A/:d/:k [
+                swap-columns sys/A d k
+                swap-rows sys/x d k
+                return true
+            ]
+        ]
+        ; no pivoting possible!
+        return false
+    ]
+    return true
+]
+
 solve: function [
     sys [map!] {Equation system of A, x, b}
     for [string!]
     return: [point2D!]
 ] [
-    A: sys/A
-    b: sys/b
     ; Gauss
-    repeat r max-row: length? A [
+    repeat d max-row: length? sys/A [
         ; swap lines if 0 on diagonal (currently assuming it's possible)
-        if zero? A/:r/:r [
-            ; swap rows
-            k: step rr r + 1 length? A [
-                unless zero? A/:rr/:r [
-                    break/return rr
-                ]
-            ]
-            either none? k [
-                max-row: r
-                break
-            ] [
-                swap-rows A r k
-                swap-rows b r k
-            ]
+        unless pivot sys d [
+            max-row: d - 1
+            break
         ]
         ; modify all following rows
-        step rr r + 1 length? A [
-            factor: A/:rr/:r / A/:r/:r
-            step c r length? sys/x [
-                A/:rr/:c: A/:rr/:c - (A/:r/:c * factor)
+        step r d + 1 length? sys/A [
+            factor: sys/A/:r/:d / sys/A/:d/:d
+            sys/b/:r: sys/b/:r - (sys/b/:d * factor)
+            step c d length? sys/A/:r [
+                sys/A/:r/:c: sys/A/:r/:c - (sys/A/:d/:c * factor)
             ]
-            b/:rr: b/:rr - (b/:r * factor)
         ]
     ]
+    print "Gauss step complete"
     ; Jordan
-    ;step/down r 1 max-row [
-    ;    b/:r: b/:r / A/:r/:r
-    ;    A/:r/:r: 1.0
-    ;    step rr 1 r - 1 [
-    ;        factor: A/:rr/:r / A/:r/:r
-    ;        step c r length? sys/x [
-    ;            A/:rr/:c: A/:rr/:c - (A/:r/:c * factor)
-    ;        ]
-    ;        b/:rr: b/:rr - (b/:r * factor)
-    ;    ]
-    ;]
-    print-matrix A
-    probe b
+    step/down d 1 max-row [
+        sys/b/:d: sys/b/:d / sys/A/:d/:d
+        sys/A/:d/:d: 1.0
+        step r 1 d - 1 [
+            factor: sys/A/:r/:d / sys/A/:d/:d
+            sys/b/:r: sys/b/:r - (sys/b/:d * factor)
+            step c d length? sys/A/:r [
+                sys/A/:r/:c: sys/A/:r/:c - (sys/A/:d/:c * factor)
+            ]
+        ]
+    ]
+    print "Jordan step complete"
     k: index? find sys/x for
-    pick b k
+    pick sys/b k
 ]
 
 print-matrix: function [
@@ -159,9 +182,10 @@ print-matrix: function [
 main: does [
     relations: read/lines get-input-file
 
-    probe sys: build-equation-system relations
-    print solve sys "SHOVEL" ; for example2: (10185, 13797), for input: (19959, 11185)
-    ;print solve sys "X" ; for example2: (9970, 13872)
+    sys: build-equation-system relations
+    print "system built"
+    ;print solve sys "SHOVEL" ; for example2: (10185, 13797), for input: (19959, 11185)
+    print solve sys "X" ; for example2: (9970, 13872)
 ]
 
 main
