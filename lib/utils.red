@@ -70,3 +70,12 @@ idx2d: function [
 ] [
     (x - 1) * ny + y
 ]
+
+one-of: function [
+    series [block! string!]
+    element [scalar!]
+    return: [logic!]
+] [
+    return to-logic find series element
+]
+
