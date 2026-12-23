@@ -79,3 +79,10 @@ one-of: function [
     return to-logic find series element
 ]
 
+pick2: function [
+    field [block!]
+    pos [pair!]
+] [
+    pick pick field pos/x pos/y
+]
+
